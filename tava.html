@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>給 TAVA AI 的完整開工指令（V3.0）｜你有才華，我有資源</title>
+  <title>給 TAVA AI 的完整開工指令（V3.1）｜你有才華，我有資源</title>
   <style>
     :root {
       --bg: #0d0f14; --surface: #161922; --surface-2: #1f2430;
@@ -64,7 +64,7 @@
   </style>
 </head>
 <body>
-  <div class="toast" id="toast">✅ 已複製整份 V3.0 指令！直接貼進 TAVA AI 即可開工</div>
+  <div class="toast" id="toast">✅ 已複製整份 V3.1 指令！直接貼進 TAVA AI 即可開工</div>
   <div class="wrap">
     <div class="top-bar">
       <button class="btn" onclick="copyAll()">📋 一鍵複製整份給 TAVA AI 指令</button>
@@ -76,10 +76,10 @@
     </div>
 
     <div class="card">
-      <span class="pill">V3.0 最新同步版・已融合三本 NotebookLM 精華</span>
+      <span class="pill">V3.1 最新同步版・完全對齊 bigtree-web-guide/go.txt</span>
       <h1>給 TAVA AI 的完整開工指令｜你有才華，我有資源</h1>
       <p class="muted" style="margin:0;">
-        已融合：27 年零負評、兩大 Slogan、才華四維度、一盤好菜組合拳＋雙軌制、顧問天使團、汪洋大海×肥沃大地、馬斯克／21點／88鍵鋼琴越級連結、富而有德×吃牛肉麵不抽佣、台灣 171.6 萬中小微官方數據、四層級自選互動卡、477+ 見證預告區與「深度專訪（不用面試）」二選一預約。
+        ✅ 已移除所有自訂色系與深色模式指令，開頭直接指向教練專屬規範頁 <code>bigtree-web-guide/go.txt</code>（固定淺色、字級 ≥20px、不斷詞、出圖清單、標準 4 行頁尾全照教練手冊跑）。內容完整保留：27 年零負評、兩大 Slogan、才華四維度、一盤好菜組合拳＋雙軌制、顧問天使團、汪洋大海×肥沃大地、馬斯克／21點／88鍵鋼琴、富而有德×不抽佣、全台 171.6 萬中小微數據、四層級自選互動卡、477 則見證預告與「深度專訪」二選一預約。
       </p>
     </div>
 
@@ -91,7 +91,7 @@
   </div>
 
   <script>
-    fetch('./tava.txt?v=3')
+    fetch('./tava.txt?v=3.1')
       .then(r => r.text())
       .then(txt => { document.getElementById('prompt').textContent = txt.trim(); })
       .catch(() => { document.getElementById('prompt').textContent = '載入失敗，請改開 ./tava.txt'; });
