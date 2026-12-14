@@ -930,7 +930,8 @@ https://coach1973.github.io/bigtree-web-guide/go.txt
               chapter: x.chapter || '',
               member: x.member || '',
               insight: x.insight_summary || x.insight || '',
-              result: x.result_highlight || x.result || ''
+              result: x.result_highlight || x.result || '',
+              tags: (x.industry_tags || []).join(' ') + ' ' + (x.topic || '') + ' ' + (x.personal_story || '')
             }));
             searchWitness();
           }
@@ -947,7 +948,7 @@ https://coach1973.github.io/bigtree-web-guide/go.txt
 
     function searchWitness() {
       const q = (document.getElementById('wSearch').value || '').trim().toLowerCase();
-      const hits = WITNESS_LIST.filter(w => !q || (w.industry + w.chapter + w.member + w.insight + w.result).toLowerCase().includes(q)).slice(0, 30);
+      const hits = WITNESS_LIST.filter(w => !q || (w.industry + w.chapter + w.member + w.insight + w.result + (w.tags || '')).toLowerCase().includes(q)).slice(0, 30);
       const box = document.getElementById('witness-results');
       if (!hits.length) {
         box.innerHTML = `<div class="subcard muted">目前資料庫未命中「${q}」——可換個相近行業關鍵字試試，或待 Mac 軍師匯入全部 500+ 則見證後再搜！</div>`;
