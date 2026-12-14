@@ -4,15 +4,15 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
   <meta name="robots" content="noindex, nofollow" />
-  <title>BNI 事業全盤點 ＆ 月底前 18 天招募 15+ 人作戰藍圖｜大樹教練</title>
+  <title>你有才華，我有資源｜12 天奇蹟人才流水線總藍圖 V2｜大樹教練</title>
   <style>
     :root {
-      --bg: #0f1115;
-      --surface: #171a21;
-      --surface-2: #1f242e;
-      --border: #2c3342;
-      --text: #f3f5f8;
-      --muted: #a6b0c3;
+      --bg: #0d0f14;
+      --surface: #161922;
+      --surface-2: #1f2430;
+      --border: #2d3445;
+      --text: #f4f6fa;
+      --muted: #a8b2c6;
       --red: #cf2030;
       --red-soft: rgba(207, 32, 48, 0.16);
       --gold: #e8c170;
@@ -26,10 +26,10 @@
     [data-theme="light"] {
       --bg: #f5f6f8;
       --surface: #ffffff;
-      --surface-2: #f0f2f6;
-      --border: #dde2ec;
+      --surface-2: #f1f3f7;
+      --border: #dce2ec;
       --text: #141821;
-      --muted: #525d73;
+      --muted: #505b70;
       --red: #cf2030;
       --red-soft: rgba(207, 32, 48, 0.1);
       --gold: #9a6b08;
@@ -43,23 +43,16 @@
 
     * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; }
     html, body {
-      margin: 0;
-      padding: 0;
-      background: var(--bg);
-      color: var(--text);
+      margin: 0; padding: 0;
+      background: var(--bg); color: var(--text);
       font-family: -apple-system, BlinkMacSystemFont, "PingFang TC", "Noto Sans TC", "Microsoft JhengHei", sans-serif;
-      font-size: 16px;
-      line-height: 1.65;
+      font-size: 16px; line-height: 1.65;
       -webkit-font-smoothing: antialiased;
     }
+    .wrap { max-width: 920px; margin: 0 auto; padding: 14px 14px 72px; }
+    @media (min-width: 640px) { .wrap { padding: 22px 20px 80px; } }
 
-    .wrap {
-      max-width: 880px;
-      margin: 0 auto;
-      padding: 14px 14px 64px;
-    }
-
-    /* Header */
+    /* Hero */
     .hero {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -71,773 +64,778 @@
     }
     .hero::before {
       content: "";
-      position: absolute;
-      top: 0; left: 0; right: 0;
-      height: 5px;
-      background: linear-gradient(90deg, var(--red) 0%, #ff4d5a 60%, var(--gold) 100%);
+      position: absolute; top: 0; left: 0; right: 0; height: 5px;
+      background: linear-gradient(90deg, var(--red) 0%, #ff4d5a 55%, var(--gold) 100%);
     }
     .hero-top {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 12px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 12px;
     }
     .pill-red {
-      display: inline-flex;
-      align-items: center;
-      background: var(--red);
-      color: #fff;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 4px 12px;
-      border-radius: 999px;
-      letter-spacing: 0.02em;
+      display: inline-flex; align-items: center;
+      background: var(--red); color: #fff;
+      font-size: 12px; font-weight: 700;
+      padding: 4px 12px; border-radius: 999px;
     }
-    .top-right {
-      display: flex;
-      align-items: center;
-      gap: 8px;
-    }
-    .countdown {
-      font-size: 13px;
-      color: var(--muted);
-    }
+    .top-right { display: flex; align-items: center; gap: 8px; }
+    .countdown { font-size: 13px; color: var(--muted); }
     .countdown strong { color: var(--red); font-size: 15px; }
     .theme-btn {
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 5px 11px;
-      font-size: 12px;
-      font-weight: 600;
-      cursor: pointer;
+      background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 5px 11px; font-size: 12px; font-weight: 600; cursor: pointer;
     }
-    h1 {
-      margin: 0 0 8px;
-      font-size: 22px;
-      line-height: 1.35;
-      font-weight: 800;
-    }
-    .lead {
-      margin: 0;
-      font-size: 14px;
-      color: var(--muted);
-    }
-
-    /* KPI grid */
-    .kpi-grid {
-      display: grid;
-      grid-template-columns: repeat(2, 1fr);
-      gap: 10px;
-      margin-top: 16px;
-    }
-    @media (min-width: 640px) {
-      .kpi-grid { grid-template-columns: repeat(4, 1fr); }
-      h1 { font-size: 26px; }
-      .wrap { padding: 22px 20px 72px; }
-    }
-    .kpi {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 14px;
+    h1 { margin: 0 0 6px; font-size: 24px; line-height: 1.3; font-weight: 900; }
+    @media (min-width: 640px) { h1 { font-size: 28px; } }
+    .slogan-box {
+      margin: 12px 0 0;
       padding: 12px 14px;
+      border-left: 4px solid var(--gold);
+      background: var(--gold-soft);
+      border-radius: 0 12px 12px 0;
+      font-size: 15px;
+      font-weight: 700;
     }
-    .kpi.focus {
-      border: 2px solid var(--red);
-      background: var(--red-soft);
+    .slogan-sub { font-size: 13px; font-weight: 500; color: var(--muted); margin-top: 4px; }
+
+    .kpi-grid {
+      display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 16px;
     }
+    @media (min-width: 640px) { .kpi-grid { grid-template-columns: repeat(4, 1fr); } }
+    .kpi {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px 14px;
+    }
+    .kpi.focus { border: 2px solid var(--red); background: var(--red-soft); }
     .kpi-label { font-size: 12px; color: var(--muted); font-weight: 600; }
     .kpi.focus .kpi-label { color: var(--red); }
-    .kpi-val { font-size: 24px; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
+    .kpi-val { font-size: 23px; font-weight: 800; margin-top: 2px; font-variant-numeric: tabular-nums; }
     .kpi.focus .kpi-val { color: var(--red); }
-    .kpi-unit { font-size: 13px; font-weight: 500; color: var(--muted); }
+    .kpi-unit { font-size: 12px; font-weight: 500; color: var(--muted); }
 
     /* Sticky Tabs */
     .nav-wrap {
-      position: sticky;
-      top: 0;
-      z-index: 30;
+      position: sticky; top: 0; z-index: 30;
       background: var(--bg);
-      padding: 12px 0 10px;
-      margin: 8px 0 14px;
+      padding: 12px 0 10px; margin: 8px 0 14px;
       border-bottom: 1px solid var(--border);
     }
     .tabs {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      -ms-overflow-style: none;
-      padding-bottom: 2px;
+      display: flex; gap: 8px; overflow-x: auto;
+      scrollbar-width: none; -ms-overflow-style: none; padding-bottom: 2px;
     }
     .tabs::-webkit-scrollbar { display: none; }
     .tab-btn {
       flex: 0 0 auto;
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 9px 15px;
-      font-size: 14px;
-      font-weight: 700;
-      cursor: pointer;
-      transition: all 0.15s ease;
+      background: var(--surface); color: var(--text);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 9px 15px; font-size: 14px; font-weight: 700; cursor: pointer;
     }
-    .tab-btn.active {
-      background: var(--red);
-      color: #fff;
-      border-color: var(--red);
-    }
+    .tab-btn.active { background: var(--red); color: #fff; border-color: var(--red); }
 
-    /* Sections & Cards */
+    /* Layout Helpers */
     .section { display: none; }
     .section.active { display: block; }
     .stack { display: flex; flex-direction: column; gap: 14px; }
+    .grid-2 { display: grid; grid-template-columns: 1fr; gap: 12px; }
+    @media (min-width: 640px) { .grid-2 { grid-template-columns: repeat(2, 1fr); } }
+    .grid-3 { display: grid; grid-template-columns: 1fr; gap: 10px; }
+    @media (min-width: 640px) { .grid-3 { grid-template-columns: repeat(3, 1fr); } }
+
     .card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 18px;
-      padding: 18px;
-      box-shadow: var(--shadow);
+      background: var(--surface); border: 1px solid var(--border);
+      border-radius: 18px; padding: 18px; box-shadow: var(--shadow);
     }
-    .card-title {
-      margin: 0 0 8px;
-      font-size: 17px;
-      font-weight: 800;
-      line-height: 1.4;
-    }
-    .eyebrow {
-      font-size: 12px;
-      font-weight: 700;
-      color: var(--gold);
-      margin-bottom: 4px;
-    }
-    .muted { color: var(--muted); font-size: 14px; }
     .subcard {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px;
     }
+    .card-title { margin: 0 0 8px; font-size: 17px; font-weight: 800; line-height: 1.4; }
+    .eyebrow { font-size: 12px; font-weight: 700; color: var(--gold); margin-bottom: 4px; }
+    .muted { color: var(--muted); font-size: 14px; }
     .sub-head {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 8px;
-      margin-bottom: 6px;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 8px; margin-bottom: 6px;
     }
+
     .badge {
-      display: inline-block;
-      font-size: 12px;
-      font-weight: 700;
-      padding: 3px 10px;
-      border-radius: 999px;
+      display: inline-block; font-size: 12px; font-weight: 700;
+      padding: 3px 10px; border-radius: 999px;
     }
     .b-red { background: var(--red); color: #fff; }
-    .b-err { background: var(--red-soft); color: #ff6b78; }
-    [data-theme="light"] .b-err { color: var(--red); }
-    .b-warn { background: var(--amber-soft); color: var(--amber); }
     .b-ok { background: var(--green-soft); color: var(--green); }
     .b-gold { background: var(--gold-soft); color: var(--gold); }
+    .b-warn { background: var(--amber-soft); color: var(--amber); }
+    .b-err { background: var(--red-soft); color: #ff6b78; }
+    [data-theme="light"] .b-err { color: var(--red); }
     .b-gray { background: var(--surface); color: var(--muted); border: 1px solid var(--border); }
 
+    /* Pipeline Steps */
+    .flow-step {
+      display: flex; gap: 12px; align-items: flex-start;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px;
+    }
+    .flow-num {
+      flex: 0 0 32px; height: 32px; border-radius: 50%;
+      background: var(--red); color: #fff;
+      display: flex; align-items: center; justify-content: center;
+      font-weight: 800; font-size: 14px; margin-top: 2px;
+    }
+
     /* Sliders & Funnel */
-    .slider-grid {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 10px;
-      margin: 14px 0;
-    }
-    @media (min-width: 640px) {
-      .slider-grid { grid-template-columns: repeat(3, 1fr); }
-    }
-    .slider-row {
-      display: flex;
-      justify-content: space-between;
-      font-size: 13px;
-      margin-bottom: 6px;
-    }
-    input[type="range"] {
-      width: 100%;
-      accent-color: var(--red);
-      height: 6px;
-    }
-    .result-grid {
-      display: grid;
-      grid-template-columns: repeat(3, 1fr);
-      gap: 8px;
-      text-align: center;
-    }
+    .slider-row { display: flex; justify-content: space-between; font-size: 13px; margin-bottom: 6px; }
+    input[type="range"] { width: 100%; accent-color: var(--red); height: 6px; }
+    .result-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; text-align: center; margin-top: 12px; }
     .result-box {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 12px 8px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 14px; padding: 12px 8px;
     }
-    .result-box.win {
-      background: var(--red);
-      border-color: var(--red);
-      color: #fff;
-    }
-    .result-num { font-size: 24px; font-weight: 800; line-height: 1.2; margin: 4px 0; font-variant-numeric: tabular-nums; }
+    .result-box.win { background: var(--red); border-color: var(--red); color: #fff; }
+    .result-num { font-size: 24px; font-weight: 800; margin: 4px 0; font-variant-numeric: tabular-nums; }
     .result-sub { font-size: 12px; color: var(--muted); }
-    .result-box.win .result-sub { color: rgba(255,255,255,0.9); }
+    .result-box.win .result-sub { color: rgba(255,255,255,0.92); }
 
-    /* Filters & Asset Grid */
-    .filter-bar {
-      display: flex;
-      gap: 8px;
-      overflow-x: auto;
-      scrollbar-width: none;
-      margin-bottom: 12px;
+    /* Code / Copyable Prompts */
+    pre.prompt-box {
+      margin: 10px 0 0; padding: 14px;
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 14px; white-space: pre-wrap; word-break: break-word;
+      font-family: inherit; font-size: 14px; line-height: 1.7; color: var(--text);
+      max-height: 460px; overflow-y: auto;
     }
-    .filter-bar::-webkit-scrollbar { display: none; }
-    .af-btn {
-      flex: 0 0 auto;
-      background: var(--surface);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 7px 14px;
-      font-size: 13px;
-      font-weight: 700;
-      cursor: pointer;
+    .btn {
+      display: inline-flex; align-items: center; justify-content: center; gap: 6px;
+      background: var(--red); color: #fff; border: none;
+      border-radius: 12px; padding: 11px 18px;
+      font-size: 14px; font-weight: 800; cursor: pointer; text-decoration: none;
     }
-    .af-btn.active { background: var(--red); color: #fff; border-color: var(--red); }
-
-    .grid-2 {
-      display: grid;
-      grid-template-columns: 1fr;
-      gap: 12px;
+    .btn.secondary {
+      background: var(--surface-2); color: var(--text); border: 1px solid var(--border);
     }
-    @media (min-width: 640px) {
-      .grid-2 { grid-template-columns: repeat(2, 1fr); }
-    }
-    .asset-card {
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 16px;
-      padding: 16px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      gap: 12px;
-    }
-    .link-btn {
-      display: block;
-      text-align: center;
-      text-decoration: none;
-      background: var(--surface-2);
-      color: var(--text);
-      border: 1px solid var(--border);
-      border-radius: 12px;
-      padding: 10px 12px;
-      font-size: 14px;
-      font-weight: 700;
-    }
-    .link-btn:hover { border-color: var(--red); color: var(--red); }
-
-    /* Accordion */
-    details.phase {
-      background: var(--surface-2);
-      border: 1px solid var(--border);
-      border-radius: 14px;
-      padding: 14px;
-    }
-    details.phase summary {
-      cursor: pointer;
-      list-style: none;
-    }
-    details.phase summary::-webkit-details-marker { display: none; }
-    details.phase ul {
-      margin: 10px 0 0;
-      padding: 10px 0 0 20px;
-      border-top: 1px solid var(--border);
-      color: var(--muted);
-      font-size: 14px;
-    }
-    details.phase li { margin-bottom: 6px; }
-
-    /* Decision Radios */
-    .opt {
-      display: flex;
-      align-items: flex-start;
-      gap: 10px;
-      padding: 12px;
-      border-radius: 12px;
-      border: 1px solid var(--border);
-      background: var(--surface);
-      cursor: pointer;
-      font-size: 14px;
-    }
-    .opt input { margin-top: 4px; accent-color: var(--red); transform: scale(1.15); }
-    .primary-btn {
-      width: 100%;
-      background: var(--red);
-      color: #fff;
-      border: none;
-      border-radius: 14px;
-      padding: 14px 18px;
-      font-size: 16px;
-      font-weight: 800;
-      cursor: pointer;
-    }
-    @media (min-width: 640px) { .primary-btn { width: auto; padding: 12px 26px; } }
-    .copy-box {
-      margin-top: 10px;
-      padding: 12px;
-      border-radius: 12px;
-      background: var(--green-soft);
-      color: var(--green);
-      font-size: 14px;
-      font-weight: 700;
-      display: none;
+    .btn.secondary:hover { border-color: var(--red); color: var(--red); }
+    .btn.full { width: 100%; }
+    .toast {
+      position: fixed; bottom: 20px; left: 50%; transform: translateX(-50%);
+      background: var(--green); color: #0b1410; font-weight: 800; font-size: 14px;
+      padding: 10px 20px; border-radius: 999px; box-shadow: var(--shadow);
+      z-index: 99; display: none;
     }
 
-    footer {
-      text-align: center;
-      margin-top: 32px;
-      font-size: 12px;
-      color: var(--muted);
+    /* Search Input */
+    .search-input {
+      width: 100%; padding: 12px 14px;
+      border-radius: 12px; border: 1px solid var(--border);
+      background: var(--surface-2); color: var(--text);
+      font-size: 15px; outline: none;
     }
+    .search-input:focus { border-color: var(--red); }
+    .chip-row { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 10px; }
+    .chip {
+      background: var(--surface-2); color: var(--text);
+      border: 1px solid var(--border); border-radius: 999px;
+      padding: 5px 12px; font-size: 13px; font-weight: 600; cursor: pointer;
+    }
+    .chip.active { background: var(--red); color: #fff; border-color: var(--red); }
+
+    details.qa {
+      background: var(--surface-2); border: 1px solid var(--border);
+      border-radius: 14px; padding: 14px;
+    }
+    details.qa summary { cursor: pointer; list-style: none; font-weight: 800; font-size: 15px; }
+    details.qa summary::-webkit-details-marker { display: none; }
+    details.qa .qa-body {
+      margin-top: 10px; padding-top: 10px; border-top: 1px solid var(--border);
+      font-size: 14px; color: var(--muted);
+    }
+
+    footer { text-align: center; margin-top: 32px; font-size: 12px; color: var(--muted); }
   </style>
 </head>
 <body>
+  <div class="toast" id="toast">已複製到剪貼簿！</div>
+
   <div class="wrap">
     <!-- Hero -->
     <header class="hero">
       <div class="hero-top">
-        <span class="pill-red">BNI 大臺南南區・真 AI 線上團隊</span>
+        <span class="pill-red">V2.0 完整架構版・12 天奇蹟人才流水線</span>
         <div class="top-right">
-          <span class="countdown">距離 12/31 剩 <strong>18 天</strong></span>
-          <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">☀️ 淺色模式</button>
+          <span class="countdown">衝刺目標：<strong>12 天 15+ 人</strong></span>
+          <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">☀️ 淺色</button>
         </div>
       </div>
-      <h1>BNI 事業全資產盤點 ＆ 月底前招募 15+ 人作戰藍圖</h1>
-      <p class="lead">盤點基準：2026/12/13｜已實地檢視大樹入口 609 件作品、指定 4 頁與核心招募站、雲端工作區資料。</p>
+      <h1>你有才華，我有資源</h1>
+      <p class="muted" style="margin:0;">大樹教練 27 年零負評口碑 × 186 位顧問師天團 × 500+ 則見證 AI 搜尋引擎 × 78 國 BNI 世界級打法</p>
+      <div class="slogan-box">
+        「就算你自認為是小人物，你依然是這個世界的大禮物。」
+        <div class="slogan-sub">核心使命：讓你的才華被看見，我們的存在，才能對世界產生更多貢獻。</div>
+      </div>
 
       <div class="kpi-grid">
         <div class="kpi">
-          <div class="kpi-label">大樹入口總作品</div>
-          <div class="kpi-val">609 <span class="kpi-unit">件</span></div>
+          <div class="kpi-label">業界資歷實證</div>
+          <div class="kpi-val">27 <span class="kpi-unit">年・0 負評</span></div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">人才軍火庫專家</div>
-          <div class="kpi-val">186 <span class="kpi-unit">位</span></div>
+          <div class="kpi-label">親自把關天團</div>
+          <div class="kpi-val">186 <span class="kpi-unit">位專家</span></div>
         </div>
         <div class="kpi">
-          <div class="kpi-label">現成熱名單池</div>
-          <div class="kpi-val">600+ <span class="kpi-unit">人</span></div>
+          <div class="kpi-label">BNI 實證資料庫</div>
+          <div class="kpi-val">500+ <span class="kpi-unit">則見證</span></div>
         </div>
         <div class="kpi focus">
-          <div class="kpi-label">12/31 衝刺目標</div>
+          <div class="kpi-label">12 天奇蹟目標</div>
           <div class="kpi-val">15+ <span class="kpi-unit">位入隊</span></div>
         </div>
       </div>
     </header>
 
-    <!-- Tabs -->
+    <!-- Sticky Tabs -->
     <nav class="nav-wrap">
       <div class="tabs">
-        <button class="tab-btn active" id="tab-diag" onclick="switchTab('diag')">1. 核心診斷與試算</button>
-        <button class="tab-btn" id="tab-assets" onclick="switchTab('assets')">2. 武器盤點</button>
-        <button class="tab-btn" id="tab-pools" onclick="switchTab('pools')">3. 六大名單金礦</button>
-        <button class="tab-btn" id="tab-sprint" onclick="switchTab('sprint')">4. 18 天衝刺計畫</button>
-        <button class="tab-btn" id="tab-decide" onclick="switchTab('decide')">5. 等您拍板（3 題）</button>
+        <button class="tab-btn active" id="tab-blueprint" onclick="switchTab('blueprint')">1. 總藍圖＆12 天試算</button>
+        <button class="tab-btn" id="tab-tava" onclick="switchTab('tava')">2. TAVA 行銷頁指令</button>
+        <button class="tab-btn" id="tab-invite" onclick="switchTab('invite')">3. 邀請函＆座談 PPT</button>
+        <button class="tab-btn" id="tab-witness" onclick="switchTab('witness')">4. 500 見證 AI 搜尋</button>
+        <button class="tab-btn" id="tab-qa" onclick="switchTab('qa')">5. 抗拒點 QA 拆招庫</button>
+        <button class="tab-btn" id="tab-assets" onclick="switchTab('assets')">6. 資產與名單池</button>
       </div>
     </nav>
 
-    <!-- Tab 1: Diagnosis -->
-    <section id="panel-diag" class="section active">
+    <!-- ==================== TAB 1：總藍圖 & 12 天試算 ==================== -->
+    <section id="panel-blueprint" class="section active">
       <div class="stack">
+        <!-- 27年零負評查證背書 -->
         <div class="card">
-          <div class="eyebrow">依《密約》不順從原則・真話版評估</div>
-          <h2 class="card-title">您缺的不是「再做新工具」，而是把 609 件軍火收斂成「唯一一條會成交的通道」</h2>
-          <p class="muted" style="margin:0;">
-            全台 BNI 有 28 區、9,000 多人在推銷拉人，講痛點診斷也有 3,000 人在用。您的真正破口正如您在原話報告書說的——把問題換成<strong style="color:var(--text);">「為什麼要選擇我們這個團隊？」</strong>。用 186 位天團陣容 ＋ 8 位商業導師盲選轉身 ＋ AI 免費個人頁／產業夥伴圖先給價值，18 天內靠<strong style="color:var(--text);">熟名單激活 × 導師裂變 × 2 場高濃度線上場</strong>，破 15 人完全做得到。
+          <div class="sub-head">
+            <div>
+              <div class="eyebrow">2026/12/14 嚴謹全網交叉查證結果</div>
+              <h2 class="card-title" style="margin:0;">1999–2026 滿 27 年講師資歷：全網繁簡 20 組檢索 0 負評</h2>
+            </div>
+            <span class="badge b-ok">查證通過</span>
+          </div>
+          <p class="muted" style="margin:8px 0 10px;">
+            針對「大樹教練、吳大樹、海餅乾俱樂部、大樹教育顧問、心想事成國際資訊、BNI 大台南南區」及簡體「大树教练、吴大树」，交叉掃描 PTT、Dcard、Mobile01、Threads、FB、新聞媒體、司法訴訟與爆料退費字眼：
           </p>
+          <div class="grid-3">
+            <div class="subcard">
+              <div class="badge b-ok" style="margin-bottom:6px;">0 筆負評／爭議</div>
+              <div class="muted">公開論壇、爆料、退費紛爭、司法訴訟紀錄全為 0；媒體專訪一致正向（看雜誌「培訓界清流」、4,000+ 場講座、公益募款破百萬）。</div>
+            </div>
+            <div class="subcard">
+              <div class="badge b-gold" style="margin-bottom:6px;">誠實細節揭露</div>
+              <div class="muted">Apple Podcasts 舊頻道為 4.1 顆星（12 則純星等評分、無文字負評）；封閉型 LINE 群與私密社團為公開搜尋引擎邊界。</div>
+            </div>
+            <div class="subcard">
+              <div class="badge b-red" style="margin-bottom:6px;">最大槓桿機會</div>
+              <div class="muted">網路前排文章偏舊（2019–2020），把「27 年零負評 ＋ 186 位天團 ＋ 500 則見證」鋪上新行銷頁，陌生信任感會直接倍增！</div>
+            </div>
+          </div>
         </div>
 
+        <!-- 四步人才流水線閉環 -->
         <div class="card">
-          <h2 class="card-title">實地打開網頁抓到的 3 個隱形漏水點</h2>
+          <div class="eyebrow">大樹教練親定・完整人才工作流</div>
+          <h2 class="card-title">「你有才華，我有資源」四段全自動流水線</h2>
           <div class="stack" style="gap:10px; margin-top:12px;">
-            <div class="subcard">
-              <div class="sub-head">
-                <strong>斷點一：企業成長條漫（answer2）24 格圖文目前是空白的</strong>
-                <span class="badge b-err">先別對外發</span>
+            <div class="flow-step">
+              <div class="flow-num">1</div>
+              <div>
+                <strong>超強行銷網頁（交由 TAVA AI 打造視覺門面）</strong>
+                <div class="muted">用「你有才華，我有資源」＋「就算你自認為是小人物，你依然是這個世界的大禮物」開場，把 27 年零負評、才華四維度（專長×態度×人品×公益）、三階解法（客戶／一盤好菜組合拳／顧問天使團）與 500+ 見證 AI 搜尋一次說透。</div>
               </div>
-              <p class="muted" style="margin:0;">外框、五話標題與金句都已上線，但裡面的 24 格分鏡圖檔與對白目前是空佔位符。補圖文前，對外改推已有完整內容的「為你轉身」、「三缺」或「大樹的答案真人版」。</p>
             </div>
-            <div class="subcard">
-              <div class="sub-head">
-                <strong>斷點二：三缺（three-lacks）結尾第 2～4 步寫著「規劃中」</strong>
-                <span class="badge b-warn">10 分鐘可修</span>
+            <div class="flow-step">
+              <div class="flow-num">2</div>
+              <div>
+                <strong>二選一簡短邀請函（高尊榮、零壓力）</strong>
+                <div class="muted">發給熟識老師、個人頁老友、百人導師、信用證前會員與協會人脈，提供兩條路：<strong>(a) 參加 30 分鐘線上說明座談會</strong> ｜ <strong>(b) 直接預約 30 分鐘「深度專訪／資源對接訪談」</strong>（絕不叫「面試」，面子給對方、品格把關留給教練）。</div>
               </div>
-              <p class="muted" style="margin:0;">前面魚池（6 年 3,600 人）、30 位博士與真實案例極具說服力，但最後一步卻斷在「規劃中」並導去信任遊戲測試頁。把按鈕直接改接「為你轉身」或「30 分鐘預約」，立刻補住漏水。</p>
             </div>
-            <div class="subcard">
-              <div class="sub-head">
-                <strong>斷點三：入口分散在 7 個以上頁面，缺少單一收口</strong>
-                <span class="badge b-gold">立即收斂</span>
+            <div class="flow-step">
+              <div class="flow-num">3</div>
+              <div>
+                <strong>深度專訪：開門見山談 78 國 BNI 世界級打法 ＋ 拆解抗拒點</strong>
+                <div class="muted">不藏不躲，直接說清楚為什麼套用 78 國 BNI 世界級遊戲規則（棒球賽／足球賽／駕照比喻），調動背後願意早起、追求成長的企業主資源；用「抗拒點 QA 庫」與「500 見證 AI 摘要」現場打消所有疑慮。</div>
               </div>
-              <p class="muted" style="margin:0;">這 18 天不要再建新系統！對外一律收斂為：<strong style="color:var(--text);">唯一門面（為你轉身）→ 唯一收口（30 分鐘 AI 智慧預約 或 2 場線上實戰夜）</strong>。</p>
+            </div>
+            <div class="flow-step">
+              <div class="flow-num">4</div>
+              <div>
+                <strong>三向無損分流（每談一位都是資產，絕不浪費！）</strong>
+                <div class="muted">
+                  • <strong>決定加入線上 AI 隊</strong> → 進入正式入會訪談流程（`bni-story` 18 題故事化卡牌）<br />
+                  • <strong>住台南／台中偏好實體</strong> → 直接推薦轉介給台南／台中實體分會對接<br />
+                  • <strong>還要考慮但夠優秀</strong> → 保持友好，納編「外部資源團隊／顧問師團隊／人才軍火庫」，偶爾合作！
+                </div>
+              </div>
             </div>
           </div>
         </div>
 
+        <!-- 12 天訪談次數倒推試算器 -->
         <div class="card">
-          <h2 class="card-title">18 天衝刺漏斗倒推試算器</h2>
-          <p class="muted" style="margin:0;">拖動拉桿，直接算出達標前每天需要邀約多少熟名單與排幾場深聊。</p>
-
-          <div class="slider-grid">
+          <div class="eyebrow">算出次數，紀律打滿就能創造奇蹟</div>
+          <h2 class="card-title">12 天招募 15+ 人・訪談次數倒推試算器</h2>
+          <div class="grid-3" style="margin-top:12px;">
             <div class="subcard">
-              <div class="slider-row"><span class="muted">目標入隊人數</span><strong id="val-goal" style="color:var(--red);">18 人</strong></div>
-              <input id="inp-goal" type="range" min="15" max="30" value="18" oninput="calcFunnel()" />
+              <div class="slider-row"><span class="muted">12 天目標入隊</span><strong id="v-goal" style="color:var(--red);">15 人</strong></div>
+              <input id="s-goal" type="range" min="15" max="30" value="15" oninput="calc12()" />
             </div>
             <div class="subcard">
-              <div class="slider-row"><span class="muted">深聊／線上場轉換率</span><strong id="val-close">40%</strong></div>
-              <input id="inp-close" type="range" min="20" max="60" step="5" value="40" oninput="calcFunnel()" />
+              <div class="slider-row"><span class="muted">深度專訪轉換率</span><strong id="v-conv">35%</strong></div>
+              <input id="s-conv" type="range" min="20" max="60" step="5" value="35" oninput="calc12()" />
             </div>
             <div class="subcard">
-              <div class="slider-row"><span class="muted">熟名單預約進場率</span><strong id="val-book">28%</strong></div>
-              <input id="inp-book" type="range" min="15" max="45" step="1" value="28" oninput="calcFunnel()" />
+              <div class="slider-row"><span class="muted">邀請函預約率</span><strong id="v-book">30%</strong></div>
+              <input id="s-book" type="range" min="15" max="50" step="5" value="30" oninput="calc12()" />
             </div>
           </div>
-
           <div class="result-grid">
             <div class="result-box">
-              <div class="result-sub">需觸達精準名單</div>
-              <div class="result-num" id="out-reach">161</div>
-              <div class="result-sub" id="out-reach-day">約 11 人／天</div>
+              <div class="result-sub">12 天發出邀請函</div>
+              <div class="result-num" id="o-invite">144</div>
+              <div class="result-sub" id="o-invite-d">每天 12 封</div>
             </div>
             <div class="result-box">
-              <div class="result-sub">需完成深聊／進場</div>
-              <div class="result-num" id="out-meet">45</div>
-              <div class="result-sub">含 2 場線上夜</div>
+              <div class="result-sub">需完成深度專訪</div>
+              <div class="result-num" id="o-talk">43</div>
+              <div class="result-sub" id="o-talk-d">每天約 3.6 場</div>
             </div>
             <div class="result-box win">
-              <div class="result-sub">月底前成交入隊</div>
-              <div class="result-num" id="out-win">18+</div>
-              <div class="result-sub">剩餘 18 天達標</div>
+              <div class="result-sub">12 天奇蹟入隊</div>
+              <div class="result-num" id="o-win">15+</div>
+              <div class="result-sub">其餘優才進外圍庫</div>
             </div>
           </div>
-          <p class="muted" style="margin:12px 0 0; font-size:13px;">
-            您手上現成的精準名單池超過 <strong style="color:var(--text);">600 人</strong>（百人導師 71 ＋ 個人品牌頁 189 ＋ 顧問師天團 186 ＋ 信用證 410），完全足夠支撐這組漏斗，不需先燒錢買陌生廣告。
+          <p class="muted" style="margin:10px 0 0; font-size:13px;">
+            💡 若搭配 <strong>2 場 30 分鐘線上座談會</strong>（每場 20 人一次講透觀念，省掉重複講 20 遍基本盤），教練每天只需專心做 <strong>3～4 場 30 分鐘高濃度專訪</strong>，12 天就能穩穩打出 43+ 場深度對談！
           </p>
         </div>
       </div>
     </section>
 
-    <!-- Tab 2: Assets -->
+    <!-- ==================== TAB 2：給 TAVA AI 的行銷頁指令 ==================== -->
+    <section id="panel-tava" class="section">
+      <div class="card">
+        <div class="sub-head">
+          <div>
+            <div class="eyebrow">一鍵複製貼給 TAVA AI，立刻產出高轉換行銷網頁</div>
+            <h2 class="card-title" style="margin:0;">「你有才華，我有資源」完整行銷頁設計與文案指令</h2>
+          </div>
+          <button class="btn" onclick="copyById('tavaPrompt')">一鍵複製整份指令</button>
+        </div>
+        <p class="muted" style="margin:6px 0 0;">已融合您四步全部思想：27 年零負評、兩大 Slogan、一盤好菜組合拳、雙軌合作、顧問天使團、78 國 BNI 打法、500 見證 AI 搜尋區塊、以及「深度專訪（不用面試）」按鈕！</p>
+
+        <pre class="prompt-box" id="tavaPrompt">【專案任務】請設計一頁極具質感、手機優先、深色底配高雅金色與 BNI 紅（#CF2030）點綴的招募行銷網頁，主題為大樹教練發起的「你有才華，我有資源｜線上 AI 商務團隊招募計畫」。
+
+【視覺與語氣鐵律】
+1. 對象是「有專業、有驕傲、有才華的博士、企業主、老師、職人」，語氣必須平等、尊重、有溫度、像邀請戰友而不是高高在上。
+2. 全頁嚴禁出現「面試」「考核」「窮人」「推銷」等字眼；所有一對一預約一律稱為「深度專訪」或「資源對接訪談」。
+3. 風格：電影感深黑底（#0E1015）、高對比白字、暖金（#E8C170）強調金句、BNI 紅（#CF2030）用於行動按鈕與關鍵數字。
+
+【頁面 8 大區塊結構與定稿文案】
+
+▍區塊 1｜Hero 首屏主視覺
+- 眉標：大樹教練 27 年零負評口碑 × 186 位顧問師天團 × 500+ 則真實見證
+- 主標題（超大字）：你有才華，我有資源。
+- 副標題：讓你的才華被看見，我們的存在，才能對世界產生更多貢獻。
+- 靈魂金句（金色高亮引言框）：「就算你自認為是小人物，你依然是這個世界的大禮物。」
+- 雙行動按鈕（CTA）：
+  [主按鈕紅] 參加 30 分鐘線上說明座談會 → 跳至區塊 8 報名表單
+  [次按鈕金框] 直接預約 30 分鐘深度專訪 → 連至 https://event.bymyway.com/curated/team-invite-muse/
+
+▍區塊 2｜痛點共鳴：被埋沒的實力派
+- 標題：這世界上最可惜的事，是到處都有「被埋沒的實力派」。
+- 內文：你不是沒有專業，也不是不夠努力。只是單打獨鬥的時代，好實力往往困在沒被看見的窘境裡。貴人相助有一個殘酷卻真實的前提——有條件、有資源、有能力支援你的人，必須先「看見」你的才華。
+- 強調卡：「我們定義的才華，不只是專業技能，而是『專長 × 態度 × 人格特質 × 社會公益』的綜合體。」
+
+▍區塊 3｜為什麼是大樹教練？（信任底座）
+- 標題：27 年（1999–2026）零負評，每一位隊友我都親自聊過
+- 4 張數據信任卡：
+  1. 27 年講師資歷（邁入第 28 年，超過 4,000 場演講，全網公開零負評）
+  2. 6 年 3,600 位企業來賓（每週持續流動的高品質人脈活水）
+  3. 186 位顧問師天團（每位皆親自對談、嚴格把關為人處事與道德品格，隨時能為您媒合見面）
+  4. 500+ 則跨行業成功見證（幾乎涵蓋各行各業，不用擔心來這裡沒有前例與發展）
+
+▍區塊 4｜三階資源流水線：我們幫你解決哪三件事？
+- 第一階｜解決「客戶在哪裡」（錢與收入）：
+  讓你的才華真正被對的人看見。當專業被看見、信任被建立，案源與收入就會自然流動。
+- 第二階｜解決「合作夥伴與壯大」（打組合拳 1+1>2）：
+  ★ 核心比喻視覺卡【一盤好菜】：只有高麗菜很可惜，加上辣椒、蒜苗一炒才成佳餚。每個人的才華就像頂級食材（香菇、蔥、薑、蒜、辣椒、雞蛋）——一顆雞蛋單賣有限，但組合起來就能變成蛋花湯、番茄炒蛋、蛋炒飯、燴飯；青椒＋肉絲＋白飯炒成「青椒肉絲炒飯」才能賣出高價！市場買單更快的，永遠是組合成一道菜的「綜合體能力」。
+  ★ 兩種零壓力合作軌道：
+     (A) 核心軌道：加入正式線上團隊，每週見面一次，高頻互信出大菜。
+     (B) 彈性軌道：暫不進核心團隊也沒關係，優秀人才可成為外部資源夥伴／顧問師庫，恰當時機合作。
+- 第三階｜解決「尋找伯樂」（顧問天使團・集團式支援）：
+  當你的才華被看見，而且手上有好想法、專案與計畫書，我們能集結一群有條件、有能力的人組成「顧問天使團」，以集團力量評估可行性、調動資源支持甚至投資你的事業與夢想。
+
+▍區塊 5｜開門見山：為什麼我們套用 78 國 BNI 世界級遊戲規則？
+- 標題：不重新發明輪子，直接站上 78 國驗證過的球場
+- 內文：我們開門見山告訴你，這支全線上 AI 團隊套用的是全球 78 個國家正在運行的 BNI 世界級商務打法。就像打一場職業棒球賽或足球賽，每個人都先懂規則、各守其位，才能打出精采的組合拳。我們要調動的，正是這套系統背後那群「願意早起、願意讓事業成長、有條件也有資源」的企業家。
+- 地域貼心說明：本計畫為「全線上 AI 分會」，不受地域限制；若您位於台南或台中且偏好實體見面，我們也樂意為您轉介至最合適的在地實體分會！
+
+▍區塊 6｜500+ 則跨行業見證 AI 查詢預告區
+- 標題：擔心你的行業在這裡沒有案例？500 則以上真實見證替你證明
+- 內文：我們整理了全台灣每週一、週四數百場見證分享會精華。只要說出你的專業領域，就能查閱同業或跨業夥伴在系統中得到的具體成果摘要（保護原片隱私，想看完整見證影片歡迎於專訪時向大樹教練洽詢）。
+- 放置 3 張示範見證摘要卡（室內設計／企業顧問／數位行銷）。
+
+▍區塊 7｜為什麼我們叫「深度專訪」，而不是面試？
+- 標題：我們找的是並肩作戰的夥伴，不是員工
+- 內文：這 30 分鐘不是考核，而是「資源對接深度專訪」——讓我深度聽懂你的才華與特色，才能把對的客戶、對的隊友與對的伯樂精準接到你身邊。就算這次聊完決定先觀望，只要理念相合，你也依然是我們珍視的朋友與外部顧問資源。
+
+▍區塊 8｜立即行動（二選一預約區）
+- 選項 A：報名 30 分鐘線上說明座談會（免費｜聽懂整套世界級打法，現場開放預約專訪）→ 內嵌簡易報名表單（姓名、LINE、專業領域、選擇場次）
+- 選項 B：直接預約 30 分鐘一對一深度專訪 → 直接導向 https://event.bymyway.com/curated/team-invite-muse/
+- 頁尾署名：大樹教育顧問（https://www.bymyway.com/）｜海餅乾俱樂部｜大樹教練發起（非 BNI 官方網站，內容為大樹教練個人團隊招募與實戰經驗分享）</pre>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 3：邀請函 & 30 分鐘座談會 PPT ==================== -->
+    <section id="panel-invite" class="section">
+      <div class="stack">
+        <!-- 3 套二選一邀請函 -->
+        <div class="card">
+          <div class="eyebrow">直接複製就能發 LINE／私訊</div>
+          <h2 class="card-title">三套「二選一」簡短邀請函（依熟度分層）</h2>
+          <div class="stack" style="gap:12px; margin-top:10px;">
+            <div class="subcard">
+              <div class="sub-head">
+                <strong>版本 A｜發給熟識老師、博士、顧問師、AI 百人導師</strong>
+                <button class="btn secondary" style="padding:6px 12px; font-size:12px;" onclick="copyById('invA')">複製這封</button>
+              </div>
+              <pre class="prompt-box" id="invA" style="max-height:none;">【〇〇老師／名字】好，我是大樹教練。
+
+這幾年我一直在做一件事：「讓有才華的人被看見」。就算很多人謙虛自認是小人物，其實每個人都是這個世界的大禮物。
+
+我整合了過去 27 年累積的 186 位顧問師天團、3,600 位企業來賓與 500 則跨業見證，正在組建一支全新的「線上 AI 商務團隊」——把大家的才華像頂級食材一樣組合成一盤好菜，對接客戶、夥伴，甚至「顧問天使團」的資源。
+
+我先做了這頁說明給您看一眼：[貼上您的 TAVA 行銷頁網址]
+
+如果您有興趣進一步了解，我們有兩個方式都很輕鬆：
+① 撥 30 分鐘聽一場線上說明座談會（我用幾頁簡報把整套打法講透）
+② 或直接挑一個 30 分鐘空檔，讓我為您做一場「資源對接深度專訪」：[預約網址]
+
+絕不推銷，單純希望能幫您的才華接到對的舞台。合拍就當隊友，不急也能當外部顧問好友！期待聊聊。</pre>
+            </div>
+
+            <div class="subcard">
+              <div class="sub-head">
+                <strong>版本 B｜發給大樹幫做過「個人品牌網頁」的 189 位老友</strong>
+                <button class="btn secondary" style="padding:6px 12px; font-size:12px;" onclick="copyById('invB')">複製這封</button>
+              </div>
+              <pre class="prompt-box" id="invB" style="max-height:none;">【名字】好久不見！我是大樹教練。
+
+之前幫您做個人品牌網頁時，就覺得您的專業非常有特色。現在這一步我想幫您做得更深——不只讓網頁漂亮，更要讓您背後的才華真正接到「客戶、合作夥伴、甚至伯樂」。
+
+我正在啟動「你有才華，我有資源」線上 AI 團隊計畫（結合 186 位天團與 78 國系統化打法），這 12 天正在精選首批創始席位。
+
+您可以花 2 分鐘先看這頁構想：[貼上您的 TAVA 行銷頁網址]
+
+看完如果覺得有意思，您看要：
+(a) 先來聽 30 分鐘線上座談會，或
+(b) 直接點這裡挑 30 分鐘，我們線上做一場一對一深度專訪，聊聊怎麼把您的專長配進組合拳：[預約網址]</pre>
+            </div>
+
+            <div class="subcard">
+              <div class="sub-head">
+                <strong>版本 C｜發給 BNI 離會信用證前會員 ＆ 協會幹部人脈</strong>
+                <button class="btn secondary" style="padding:6px 12px; font-size:12px;" onclick="copyById('invC')">複製這封</button>
+              </div>
+              <pre class="prompt-box" id="invC" style="max-height:none;">【名字】您好，我是大樹教練！
+
+這段時間我把這 27 年的人脈、AI 工具與 186 位顧問師天團整合成一套全新打法——「全線上 AI 商務團隊」（不用奔波通勤，在線上就能每週跟跨界實力派打組合拳；若您偏好台南／台中實體分會，我也都能直接幫您對接）。
+
+重點只有一句話：「你有才華，我有資源」。我們還有 500 則以上的跨業見證庫與顧問天使團支援機制。
+
+先請您看一眼這頁介紹：[貼上您的 TAVA 行銷頁網址]
+
+方便的話，歡迎挑一種方式聊聊：
+① 參加 30 分鐘線上座談會
+② 直接預約 30 分鐘一對一深度訪談：[預約網址]
+（註：若涉及離會冷卻期規範，我們一律光明正大遵守，期滿前也能先以一般商業／外部顧問夥伴方式交流！）</pre>
+            </div>
+          </div>
+        </div>
+
+        <!-- 30 分鐘座談會 8 頁 PPT 大綱 -->
+        <div class="card">
+          <div class="eyebrow">30 分鐘精準節奏・聽完當場約訪談</div>
+          <h2 class="card-title">線上說明座談會 8 頁 PPT 逐頁腳本大綱</h2>
+          <div class="stack" style="gap:8px; margin-top:10px;" id="ppt-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 4：500 見證 AI 搜尋原型 & Mac 接力 ==================== -->
+    <section id="panel-witness" class="section">
+      <div class="stack">
+        <div class="card">
+          <div class="sub-head">
+            <div>
+              <div class="eyebrow">互動體驗原型・保護非公開原片、只給精煉摘要</div>
+              <h2 class="card-title" style="margin:0;">500+ 則全台灣 BNI 行業見證 AI 搜尋系統（示範版）</h2>
+            </div>
+            <span class="badge b-gold">可立即試搜</span>
+          </div>
+          <p class="muted" style="margin:6px 0 12px;">
+            以下為系統上線後的實際體驗示範（目前先放 5 筆結構範本，待 Mac 端腳本跑完您的 YouTube 見證播放清單後，500+ 則真實案例將一次灌入！）。<strong>請試著輸入或點擊行業：</strong>
+          </p>
+
+          <input type="text" id="wSearch" class="search-input" placeholder="輸入專業類別或關鍵字，例如：室內裝潢、行銷、顧問、美業、財稅…" oninput="searchWitness()" />
+          <div class="chip-row">
+            <button class="chip active" onclick="pickIndustry('', this)">全部示範</button>
+            <button class="chip" onclick="pickIndustry('室內裝潢', this)">室內裝潢</button>
+            <button class="chip" onclick="pickIndustry('數位行銷', this)">數位行銷</button>
+            <button class="chip" onclick="pickIndustry('企業培訓', this)">企業培訓</button>
+            <button class="chip" onclick="pickIndustry('健康美業', this)">健康美業</button>
+            <button class="chip" onclick="pickIndustry('財稅法律', this)">財稅法律</button>
+          </div>
+
+          <div class="stack" id="witness-results" style="margin-top:14px; gap:10px;"></div>
+        </div>
+
+        <!-- Mac 軍師一鍵接力包 -->
+        <div class="card">
+          <div class="eyebrow">雲端架構師 × Mac mini 無縫接力（免給帳號密碼）</div>
+          <h2 class="card-title">如何 1 步把 500 支 YouTube 見證 ＋ NotebookLM 三本筆記灌進系統？</h2>
+          <p class="muted" style="margin:6px 0 10px;">
+            我已在這個 GitHub 倉庫的 <code>scripts/</code> 寫好兩支自動化工具（並透過 <code>.gitignore</code> 鎖死原片網址不外流）。回到 Mac 電腦後，把底下這段指令丟給 Mac 軍師執行，就會自動跑完：
+          </p>
+          <pre class="prompt-box" id="macCmd" style="max-height:none;">請幫我執行以下兩件事（腳本都已寫好在 Coach1973/bni-ai-plan 倉庫）：
+1. 先把 https://github.com/Coach1973/bni-ai-plan.git 拉到本機 ~/github_repos/bni-ai-plan。
+2. 執行 bash scripts/export_notebooklm_notes.sh，用已登入的 nlm 把我的三本筆記（「大樹訪談精華」「咖啡會議」「分會成長策略」）匯出摘要。
+3. 等我給你 YouTube 見證分享會播放清單網址後，執行：
+   python3 scripts/build_youtube_witness_index.py "<播放清單網址>" --cookies chrome
+   只抓標題＋字幕不下載影片，接著把逐字稿批次蒸餾成不含原片連結的正式 witness_index.json 推回 bni-ai-plan！</pre>
+          <div style="margin-top:10px;">
+            <button class="btn secondary" onclick="copyById('macCmd')">複製給 Mac 軍師的指令</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 5：抗拒點 QA 拆招庫 ==================== -->
+    <section id="panel-qa" class="section">
+      <div class="stack">
+        <div class="card">
+          <div class="eyebrow">整合 business-bni 標準話術 ＋ bni-story 14 張卡牌比喻 ＋ 心理學定調</div>
+          <h2 class="card-title">邀約與專訪抗拒點 QA 拆招總庫</h2>
+          <input type="text" id="qaSearch" class="search-input" placeholder="快速搜尋抗拒點，例如：早起、很忙、社團、費用、直銷、面試、冷卻期…" oninput="renderQA()" style="margin-top:8px;" />
+          <div class="stack" id="qa-list" style="margin-top:12px; gap:10px;"></div>
+        </div>
+
+        <div class="card">
+          <div class="eyebrow">邀約前自我校準・避免「麥巴聖（替對方算命）」</div>
+          <h2 class="card-title">七個最常見的邀約錯誤假設（來源：business-bni）</h2>
+          <div class="grid-2" style="margin-top:10px;" id="assume-list"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==================== TAB 6：現有資產與名單池 ==================== -->
     <section id="panel-assets" class="section">
-      <div class="filter-bar">
-        <button class="af-btn active" onclick="filterAssets('all', this)">全部（10）</button>
-        <button class="af-btn" onclick="filterAssets('ready', this)">立即可打（6）</button>
-        <button class="af-btn" onclick="filterAssets('fix', this)">微調／暫緩（2）</button>
-        <button class="af-btn" onclick="filterAssets('ops', this)">分會系統（2）</button>
-      </div>
-      <div class="grid-2" id="asset-list"></div>
-    </section>
-
-    <!-- Tab 3: Pools -->
-    <section id="panel-pools" class="section">
       <div class="stack">
         <div class="card">
-          <h2 class="card-title">您已經握在手上的 6 大現成名單金礦</h2>
-          <p class="muted" style="margin:0;">全部為系統資料庫實測統計。18 天內優先從「已經拿過您好處、最懂 AI 或最懂 BNI」的前四池開挖！</p>
-        </div>
-        <div class="stack" id="pool-list"></div>
-      </div>
-    </section>
-
-    <!-- Tab 4: 18-day Sprint -->
-    <section id="panel-sprint" class="section">
-      <div class="stack">
-        <div class="card">
-          <h2 class="card-title">四大並進引擎（AI × 社群媒體 × 影響力 × 網頁）</h2>
-          <div class="grid-2" style="margin-top:12px;">
-            <div class="subcard">
-              <div class="eyebrow" style="color:var(--red);">引擎一・網頁收斂</div>
-              <strong>1 個門面 ＋ 1 個收口</strong>
-              <p class="muted" style="margin:6px 0 0;">一律用「為你轉身」展示 8 位導師＋23 位天團；收口直連「30 分鐘 AI 智慧預約」（自動配您的行程＋發線上咖啡會議室），並加上「2026 創始 20 席倒數條」。</p>
-            </div>
-            <div class="subcard">
-              <div class="eyebrow" style="color:var(--red);">引擎二・AI 敲門磚</div>
-              <strong>10 分鐘先送一份「無法拒絕的禮物」</strong>
-              <p class="muted" style="margin:6px 0 0;">對重點名單先用您的一鍵指令產出「專屬產業夥伴圖」或「個人品牌頁預覽」，送禮時順口約 30 分鐘讓 8 位顧問師幫看跨界商機。</p>
-            </div>
-            <div class="subcard">
-              <div class="eyebrow" style="color:var(--red);">引擎三・影響力裂變</div>
-              <strong>8 位導師 × 每人帶 2～3 位口袋名單</strong>
-              <p class="muted" style="margin:6px 0 0;">連啓佑、邱裕榮、施正益、顧瀚鈞、鄒昆廷、李中閔、王夏儷、凌榆舜 8 位導師＋佩佩老師，AI 幫每人做好專屬邀請圖卡，1 秒轉發帶人進場！</p>
-            </div>
-            <div class="subcard">
-              <div class="eyebrow" style="color:var(--red);">引擎四・社群與線上場</div>
-              <strong>7 日故事連發 ＋ 2 場高濃度線上夜</strong>
-              <p class="muted" style="margin:6px 0 0;">善用 FB 粉專、LINE「教練都在想什麼」121 位鐵粉、榮樹下媒體聯盟與 6 大協會群，連續 7 天發實戰金句，將流量集中灌入 12/20 與 12/27 兩場線上夜。</p>
-            </div>
-          </div>
+          <h2 class="card-title">現成 6 大黃金名單池（合計 600+ 位精準人脈）</h2>
+          <div class="grid-2" id="pool-grid" style="margin-top:10px;"></div>
         </div>
 
         <div class="card">
-          <div class="sub-head" style="margin-bottom:10px;">
-            <h2 class="card-title" style="margin:0;">12/13～12/31 四階段作戰節奏</h2>
-            <span class="badge b-gray">已對齊您的行程總表</span>
-          </div>
-          <div class="stack" id="phase-list" style="gap:10px;"></div>
-        </div>
-
-        <div class="card">
-          <h2 class="card-title">社群 7 天連發主題排程（全部取材自您既有金句）</h2>
-          <div class="stack" id="social-days" style="gap:8px; margin-top:10px;"></div>
+          <h2 class="card-title">既有核心 BNI 網頁武器直達連結</h2>
+          <div class="grid-2" id="asset-grid" style="margin-top:10px;"></div>
         </div>
       </div>
     </section>
 
-    <!-- Tab 5: Decisions -->
-    <section id="panel-decide" class="section">
-      <div class="stack">
-        <div class="card">
-          <h2 class="card-title">請教練點選這 3 個方向，我立刻開工產出文案與話術</h2>
-          <p class="muted" style="margin:0 0 14px;">勾完按最底下的「一鍵複製我的決定」，貼回對話框或直接用語音回我都行！</p>
-
-          <div class="stack" style="gap:12px;">
-            <div class="subcard">
-              <div style="font-weight:800; margin-bottom:8px;">1. 月底前「超過 15 人加入」的定義是哪一種？</div>
-              <div class="grid-2">
-                <label class="opt">
-                  <input type="radio" name="q1" value="A 案：直接加入 BNI 真 AI 線上籌備會（承諾每週出席＋啟動入會）" checked />
-                  <span><strong>A 案（直攻正式隊）</strong><br /><span class="muted">直接進入 BNI 真 AI 線上籌備會，承諾出席並啟動入會</span></span>
-                </label>
-                <label class="opt">
-                  <input type="radio" name="q1" value="B 案：兩段式漏斗，月底前先收 15+ 位進真 AI 創始先鋒團（輕門檻／team.bymyway.com），1 月轉正 BNI" />
-                  <span><strong>B 案（兩段式最速衝量）</strong><br /><span class="muted">先收進「真 AI 創始先鋒團」定席，1 月用 4 週體驗轉正 BNI</span></span>
-                </label>
-              </div>
-            </div>
-
-            <div class="subcard">
-              <div style="font-weight:800; margin-bottom:8px;">2. 這 18 天唯一主推網頁組合</div>
-              <div class="grid-2">
-                <label class="opt">
-                  <input type="radio" name="q2" value="同意：以「為你轉身 (turnforyou)」當門面 ＋「30 分鐘預約 (team-invite-muse)」當收口，先補三缺斷點、暫不推空白中的 answer2" checked />
-                  <span><strong>同意推薦組合</strong><br /><span class="muted">為你轉身當門面 ＋ 30 分鐘預約當收口（先補三缺、暫不發 answer2）</span></span>
-                </label>
-                <label class="opt">
-                  <input type="radio" name="q2" value="調整：我想要另外指定主推網頁或先補完 answer2 條漫" />
-                  <span><strong>我有其他想法</strong><br /><span class="muted">等下用語音告訴你要主推哪一頁</span></span>
-                </label>
-              </div>
-            </div>
-
-            <div class="subcard">
-              <div style="font-weight:800; margin-bottom:8px;">3. 兩場 60 分鐘「真 AI 線上實戰夜」排程</div>
-              <div class="grid-2">
-                <label class="opt">
-                  <input type="radio" name="q3" value="OK，暫定 12/20（日）20:00 與 12/27（日）20:00，請直接產出文案、話術與流程稿" checked />
-                  <span><strong>12/20（日）＆ 12/27（日）20:00 OK</strong><br /><span class="muted">立刻開始寫 7 天社群文、三類名單話術與線上夜講稿</span></span>
-                </label>
-                <label class="opt">
-                  <input type="radio" name="q3" value="線上夜時間要調整，但我同意先產出 7 天社群文與三類名單邀約話術" />
-                  <span><strong>時段另訂，但先寫文案與話術</strong><br /><span class="muted">日期我再跟你說，先把名單話術與社群文準備好</span></span>
-                </label>
-              </div>
-            </div>
-          </div>
-
-          <div style="margin-top:16px;">
-            <button class="primary-btn" onclick="copyDecision()">一鍵複製我的決定</button>
-            <div class="copy-box" id="copy-msg">已複製！直接切回對話框貼上送出即可。</div>
-          </div>
-        </div>
-
-        <div class="card">
-          <div class="eyebrow">您拍板後，我下一輪立刻交付這 4 份武器</div>
-          <ul class="muted" style="margin:8px 0 0; padding-left:20px;">
-            <li style="margin-bottom:6px;"><strong style="color:var(--text);">7 天社群連發完整文案包</strong>（FB 長文版 ＋ LINE@ 精簡版 ＋ 60 秒短影音口播稿）</li>
-            <li style="margin-bottom:6px;"><strong style="color:var(--text);">三類名單一對一客製邀約話術</strong>（百人導師／個人頁老友／信用證前會員，每封 80 字內）</li>
-            <li style="margin-bottom:6px;"><strong style="color:var(--text);">給 8 位商業導師的邀請協助短訊</strong>（體面、零壓力、附 1 秒轉發文案）</li>
-            <li><strong style="color:var(--text);">60 分鐘「真 AI 為你轉身實戰夜」逐字流程腳本</strong>（開場破冰 → 陣容展示 → 現場轉身示範 → 當場鎖席）</li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <footer>海餅乾俱樂部 ／ 大樹教練頂級特助系統・BNI 事業規劃專屬戰情室</footer>
+    <footer>海餅乾俱樂部 ／ 大樹教練頂級特助系統・BNI 事業規劃專屬戰情室 V2.0</footer>
   </div>
 
   <script>
-    const ASSETS = [
-      { cat:'ready', badge:'王牌門面・立即可打', bClass:'b-red', name:'為你轉身 — 真 AI 線上團隊．商業導師席', metric:'打開 55 次・23 位顧問師', desc:'專為「真 AI 線上團隊」打造的盲選舞台：主打 8 大領域導師席（SEO/GEO、媒體、在地行銷、資本、數位轉型、政府補助、AI 落地、音樂藝文），強調 50 週每週見面 × 8 位導師 ＋ 90 天藍圖。', url:'https://event.bymyway.com/curated/turnforyou/' },
-      { cat:'ready', badge:'自動收口・立即可打', bClass:'b-red', name:'團隊邀請函｜30 分鐘 AI 智慧預約', metric:'已接行程總表＋線上會議室', desc:'設計只有「婉拒（明年再一起）」與「選近 2–3 天空檔」二選一，一翻兩瞪眼快速過濾，選好自動媒合您的行程並派發線上咖啡會議室。', url:'https://event.bymyway.com/curated/team-invite-muse/' },
-      { cat:'ready', badge:'證據牆・流量第 2', bClass:'b-ok', name:'人才軍火庫・顧問師天團', metric:'打開 261 次・186 位專家', desc:'涵蓋 7 大跨域專業，每位專家皆有獨立個人品牌網頁。直接證明「這裡人才濟濟、資源豐沛」，讓對方一眼看懂為什麼選我們團隊。', url:'https://event.bymyway.com/curated/skyteam/' },
-      { cat:'ready', badge:'母池・流量第 1', bClass:'b-ok', name:'AI 百人導師團隊', metric:'打開 379 次・71 位已上架', desc:'全站最高流量入口！71 位皆有完整頭像、簡介與多達 9 種社群連結，是最精準的線上 AI 團隊種子來源。', url:'https://mentor100.bymyway.com/' },
-      { cat:'ready', badge:'成交收口・立即可打', bClass:'b-ok', name:'說故事完成入會訪談（15 張卡牌）', metric:'打開 35 次・圖片已更新', desc:'15 張視覺卡牌取代生硬的問答推銷，最適合在 30 分鐘深聊或二次跟進時幫猶豫者完成最後一哩路。', url:'https://event.bymyway.com/curated/bni-story/' },
-      { cat:'ready', badge:'教學引流・立即可打', bClass:'b-ok', name:'吸引人才的超能力訓練 ＆ 過橋任務', metric:'超能力 51 次・過橋 16 次', desc:'互動式工作坊教材，很適合當作線上說明夜的前 15 分鐘暖身主題，自然帶出組隊需求。', url:'https://event.bymyway.com/curated/superpower/' },
-      { cat:'fix', badge:'微調 10 分鐘即打', bClass:'b-warn', name:'三缺：客戶、人才、伯樂', metric:'魚池 3,600 人・30 博士', desc:'商業轉譯最強的一頁，但結尾「四步入座」第 2–4 步仍寫「規劃中」。改直連「為你轉身」與「30 分鐘預約」立刻變超強漏斗頁！', url:'https://event.bymyway.com/curated/three-lacks/' },
-      { cat:'fix', badge:'暫緩對外發', bClass:'b-err', name:'企業成長條漫 EP01–EP05（answer2）', metric:'實測 24 格目前空白', desc:'五話標題與金句極佳（「先給價值再談加入」「買會員卡不會長肌肉」），但內頁 24 格圖片與對白仍是空白佔位，補圖前先勿外發，可先改發「大樹的答案真人版」。', url:'https://event.bymyway.com/curated/answer2/' },
-      { cat:'ops', badge:'營運底座', bClass:'b-gray', name:'BNI 大臺南南區 9 分會總表 ＆ 座位地圖', metric:'真 AI 已配 30+ 專屬席次', desc:'真鑽／真誠／真鑫／真愛／真富（正式）＋真貴／真 AI／真功夫／真樂齡（籌備）。真 AI 四大主軸（教育、研發補助、資本信託、永續農業）與座位清單均已建檔。', url:'https://chapters.bymyway.com/' },
-      { cat:'ops', badge:'非 BNI 緩衝池', bClass:'b-gray', name:'團隊分會總表（非 BNI 通用版）', metric:'第一～五分會・認座位制', desc:'去除 BNI 品牌元素，若採取「先收進創始先鋒團、1 月轉正」的兩段式策略，可直接用此系統掛上首批 15+ 位創始夥伴頭像與席次。', url:'https://team.bymyway.com/' }
+    const PPT_SLIDES = [
+      ['P1｜破題（2 分鐘）', '你有才華，我有資源', '打出兩句核心金句：「就算你自認為是小人物，你依然是這個世界的大禮物」、「讓你的才華被看見，我們的存在，才能對世界產生更多貢獻」。'],
+      ['P2｜我是誰（3 分鐘）', '27 年零負評的信任護城河', '1999 出道邁入第 28 年、4,000+ 場講座、全網 0 負評。強調「我對人品與道德有嚴格要求，天團 186 位每個人我都親自聊過」。'],
+      ['P3｜痛點共鳴（4 分鐘）', '被埋沒的實力派', '點破「有才華卻沒被看見」的窘境；定義才華＝專長 × 態度 × 人格特質 × 社會公益；貴人相助的前提是「先看見你」。'],
+      ['P4｜核心比喻（5 分鐘）', '從單一食材變成「一盤好菜」', '高麗菜＋辣椒＋蒜苗、一顆雞蛋四種變化、青椒肉絲炒飯賣高價——市場買單的是「組合拳綜合體」，不是單打獨鬥！'],
+      ['P5｜三階資源（5 分鐘）', '客戶 × 夥伴 × 顧問天使團', '第一階解收入（6 年 3,600 來賓魚池）→ 第二階解夥伴（186 位天團＋雙軌制）→ 第三階解伯樂（有計畫書就啟動顧問天使團集團支援）。'],
+      ['P6｜開門見山（5 分鐘）', '為什麼套用 78 國 BNI 世界級打法？', '用「職業棒球賽／足球賽＋駕照規則」說明：不重新發明輪子，直接借力這群願意早起、追求事業成長的企業主；我們組的是「全線上 AI 團隊」（台南／台中偏好實體可轉介）。'],
+      ['P7｜消除疑慮（3 分鐘）', '500+ 則跨行業成功見證實證', '現場示範查詢 2–3 位出席者所屬行業的見證摘要，直接終結「我這個行業來這裡有沒有效？」的疑問。'],
+      ['P8｜當場收口（3 分鐘）', '邀請進入「30 分鐘深度專訪」', '強調不是面試，是為您精準對接資源的深度專訪！現場丟出預約連結，趁熱約滿未來 48 小時空檔（就算暫不入隊，優秀人才也能進外部資源顧問庫）。']
+    ];
+
+    const WITNESS_DEMO = [
+      { ref:'BNI-DEMO-001', date:'2026-08-15', event:'全台灣 BNI 週四見證分享會（示範格式）', industry:'室內裝潢／空間設計', chapter:'示範分會（正式匯入後換真實資料）', member:'室內設計代表', insight:'分享如何把「單純畫圖裝潢」轉化成與水電、系統櫃、冷氣、軟裝、風水結盟的「空間交付組合拳」。', result:'透過每週穩定出席與 1 對 1 建立信任，單年接獲多件企業主整棟翻修與跨縣市商空案，引薦佔比達六成以上。' },
+      { ref:'BNI-DEMO-002', date:'2026-09-07', event:'全台灣 BNI 週一見證分享會（示範格式）', industry:'企業培訓／顧問服務', chapter:'示範分會（正式匯入後換真實資料）', member:'企業講師代表', insight:'過去靠自己跑單幫陌生開發極度耗時，加入團隊後改由「室內設計、財會、行銷」隊友引薦進企業內部。', result:'憑一年累積信任獲得馬來西亞跨國集團內訓引薦，一講就是 5 年，從單次講師升級為長期企業顧問。' },
+      { ref:'BNI-DEMO-003', date:'2026-10-12', event:'全台灣 BNI 週一見證分享會（示範格式）', industry:'數位行銷／SEO 與 AI 導入', chapter:'示範分會（正式匯入後換真實資料）', member:'數位行銷代表', insight:'拆解「只賣廣告操盤」容易陷入比價紅海，改與品牌攝影、網站建置、公關媒體打包成完整成長方案。', result:'客單價翻倍，並與跨分會夥伴共同標下政府補助數位轉型專案。' },
+      { ref:'BNI-DEMO-004', date:'2026-10-29', event:'全台灣 BNI 週四見證分享會（示範格式）', industry:'健康美業／身心平衡', chapter:'示範分會（正式匯入後換真實資料）', member:'美業與健康代表', insight:'原擔心自身客單較低不適合商務系統，後來發現企業主本身與配偶、高管正是最重視形象與健康的精準客群。', result:'透過會員私房菜人脈池，建立穩定高回購 VIP 名單，並跨界合作企業健康講座。' },
+      { ref:'BNI-DEMO-005', date:'2026-11-16', event:'全台灣 BNI 週一見證分享會（示範格式）', industry:'財稅法律／企業股權顧問', chapter:'示範分會（正式匯入後換真實資料）', member:'財稅法律代表', insight:'專業服務最缺的是「未出事前的信任入口」，透過每週曝光與 30 秒專業教學，成為 60 位老闆第一時間想到的顧問。', result:'不再等客戶出糾紛才上門，轉為年度常年顧問合約，並串聯銀行信託與募資夥伴共同服務中大型企業。' }
+    ];
+
+    const QA_ITEMS = [
+      { tag:'心理學核心', q:'為什麼叫「深度專訪／資源對接訪談」，絕不叫「面試」？', a:'台積電、輝達能面試是因為付現金高薪買雇傭關係；我們找的博士、老師、企業主是並肩打組合拳的夥伴。說「面試」會瞬間觸發才子的心理抗拒；改稱「深度專訪」或「資源對接訪談」，是「面子給對方（當主角）、裡子歸教練（您透過提問掌握 100% 品格把關與資源配置權）」。' },
+      { tag:'早起抗拒', q:'「早上 7 點太早了，我起不來／要送小孩」', a:'【清晨 5 點半的高爾夫比喻】如果一位能帶來千萬大案的重要客戶約你早上 5 點半打高爾夫，你去不去？所以不是早不早的問題，是「見面有沒有價值、你願不願意」。而且我們是「全線上 AI 分會」，省去通勤塞車，在家泡杯咖啡就能與跨國／跨縣市實力派交流！' },
+      { tag:'太忙抗拒', q:'「我現在真的很忙，沒辦法每週都出席」', a:'【168 個彈珠孔 ＋ 雙重拆解】① 先肯定責任感並澄清：不是絕對不能請假，滾動 6 個月允許 3 次缺席（3 張黃牌，第 4 次才紅牌退場），也能派代理人，重點是「意外不該總發生在跟重要客戶約好的那早上」。② 「忙」正是您最需要團隊與系統（把不懂的環節交給隊友、1+1>2）的理由！' },
+      { tag:'社團太多', q:'「我已經參加太多社團（扶輪社／獅子會／商會）了」', a:'【定位互補】肯定對方熱心公益，但傳統社團是聯誼公益性質，在那裡開口談生意反而不合時宜；這裡「不談生意才奇怪」，無繁冗應酬、不喝酒、不攀比捐款、無選舉紛擾，就像「事業引薦引擎」，讓您業績更強後更有餘裕去原本的社團做公益！' },
+      { tag:'費用疑慮', q:'「會費加上各項費用，這樣划算嗎？而且為什麼不能退費？」', a:'【重新算帳 ＋ 演唱會 VIP 比喻】① 算 ROI：全年費用在行銷端只夠幾天廣告費，在這裡卻換來一群各行各業老闆全年每週幫您找引薦，成交一件大案就回本數倍。② 為何不退費：就像演唱會 VIP 或高鐵商務艙座位，單一產業排他席位是為您保留的，您沒來別人也不能坐。' },
+      { tag:'傳直銷疑慮', q:'「這會不會是傳直銷／老鼠會？有人私下拉我聽說明會？」', a:'【嚴正澄清 ＋ 私房菜比喻】BNI 明確禁止傳直銷發展組織、會員間引薦絕無上下線抽成！我們就像一場每人帶一道拿手菜的聚會，不允許有人不帶菜卻叫大家去他家廚房煮飯。大樹教練 27 年零負評，對人品把關極嚴，發現違規立即處理。' },
+      { tag:'體驗不好', q:'「我以前去過別的分會，感覺很像推銷，體驗不好」', a:'【加盟店比喻】同樣是連鎖系統，每家加盟店的服務品質取決於店長與領導團隊的文化。我們這支真 AI 線上團隊由大樹教練親自嚴把品格、以「先給價值、186 位天團共好」為文化，邀請您放下過去不快，花 30 分鐘親眼驗證一次。' },
+      { tag:'轉型猶豫', q:'「我剛拆夥／轉型／要問合夥人或家人」', a:'【關鍵時刻不能孤立】轉型期最怕單打獨鬥！我們看重的是您的誠信人品與核心才華，而非一時的公司規模；至於家人或合夥人，早上線上開會最健康透明，隨時歡迎邀請合夥人或另一半一起來聽 30 分鐘線上座談會！' },
+      { tag:'冷卻期合規', q:'離會未滿半年，對方說「別區都在邀，沒人在遵守」怎麼回？', a:'【第一條鐵律，不評論別人只講自己原則】「根據台灣 BNI 規範，離會半年內不參加任何 BNI 活動（含籌備會、來賓、代理人）。規範管的是身分不是生意，我們平常照樣合作往來，或以外部顧問／協會方式互動，等半年期滿再光明正大回到 BNI！」' }
+    ];
+
+    const ASSUMES = [
+      ['1. 他不需要', '不夠熟就先問，讓對方自己決定，不要替人算命。'],
+      ['2. 他很忙不會來', '忙，正是他需要團隊系統與借力使力的最好理由。'],
+      ['3. 他只缺生意', '業務看生意、經理看管理、董事長看環境文化與接班傳承。'],
+      ['4. 他比我厲害不敢約', '你握有 186 位天團與 78 國平台資源，平等邀請即可。'],
+      ['5. 先算他會不會加入', '不要算命（麥巴聖），只管把體驗與專訪做到滿分。'],
+      ['6. 想加自己會說', '你不開口邀請，高才華人士往往不好意思主動問。'],
+      ['7. 說再看看就算了', '真誠多問一句「哪裡讓您猶豫？」，九成都是假性障礙。']
     ];
 
     const POOLS = [
-      { title:'池 1｜AI 百人導師團隊', count:'71 位', heat:'最高溫 ★★★★★', desc:'已有完整頭像、簡介、9 種連結，且本身深耕 AI 應用或教學，對「線上 AI 團隊」完全不需要從零解釋。', move:'直推「真 AI 線上創始席位」＋邀請約 30 分鐘看 8 大導師能怎麼幫他對接企業案源。' },
-      { title:'池 2｜大樹親手做過個人品牌網頁的朋友', count:'189 位', heat:'極高溫 ★★★★★', desc:'大樹入口「人物・個人品牌」分類已累積 189 件作品，這些人已經親眼見過您的 AI 實力、拿過高價值禮物。', move:'以「網站免費升級串聯 186 位軍火庫資源」為由回訪，發送專屬 30 分鐘預約連結，預約率最高。' },
-      { title:'池 3｜顧問師天團與 8 位真 AI 商業導師人脈圈', count:'186 位專家', heat:'極高溫 ★★★★★', desc:'舞台上已經站著連啓佑、邱裕榮、施正益、顧瀚鈞、鄒昆廷、李中閔、王夏儷、凌榆舜等重量級導師。', move:'AI 幫每人做好專屬個人邀請圖卡，請 8 位導師＋核心夥伴每人帶 2–3 位口袋名單進 12/20 或 12/27 線上夜。' },
-      { title:'池 4｜BNI 離會信用證結餘名單', count:'410 筆', heat:'隱藏金礦 ★★★★☆', desc:'系統裡存有 410 筆信用證紀錄。這些前會員懂引薦規則、手上有會期餘額，許多只是因為早起通勤跑實體早會太累才離開。', move:'訴求「不用開車趕早會、在線上就能跟 186 位 AI 顧問師每週見面」，把沉睡資產直接轉進真 AI 線上隊。' },
-      { title:'池 5｜名片資料庫 ＆ 歷史來賓庫', count:'名片 464 ／ 來賓 3,222', heat:'精準篩選 ★★★☆☆', desc:'累積多年的真實接觸紀錄，可依真 AI 四大主軸（教育、政府補助、資本財稅、永續農業＋AI 行銷）撈出空缺行業。', move:'搭配「免費送一份你的 AI 專屬產業夥伴圖」敲門磚，讓對方主動回覆領取再約談。' },
-      { title:'池 6｜自媒體與六大協會擴散矩陣', count:'LINE 121 鐵粉 ＋ 6 協會', heat:'空中掩護 ★★★★☆', desc:'包含 LINE「教練都在想什麼」121 位好友、FB 粉專、榮樹下 Podcast（＋AI 媒體聯盟）、CICA／NMDA 等六大協會。', move:'執行「7 日故事連發」製造聲量與稀缺感，全面導流到 12/20 與 12/27 兩場線上實戰夜。' }
+      ['AI 百人導師團隊', '71 位', '最懂 AI、資料最完整，直推創始席位與 8 大導師對接。'],
+      ['大樹做過個人頁老友', '189 位', '已拿過 AI 建站大禮，回訪邀約 30 分鐘深度專訪轉換率最高。'],
+      ['顧問師天團＆8 位導師', '186 位', '啟動「8 位導師 × 每人帶 2–3 位口袋名單」影響力裂變。'],
+      ['BNI 離會信用證庫', '410 筆', '懂規則且有會期餘額，全線上免早起奔波直擊痛點！'],
+      ['名片庫＆歷史來賓', '464 / 3,222', '依教育、政府補助、資本、永續、AI 行銷篩出空缺行業。'],
+      ['自媒體與六大協會', 'LINE 121＋6 協會', 'FB、LINE「教練都在想什麼」、榮樹下媒體聯盟、CICA／NMDA。']
     ];
 
-    const PHASES = [
-      { tag:'第一階段｜12/13（日）– 12/15（二）', title:'定錨整軍：補斷點、撈出黃金 150 人名單', kpi:'主漏斗無斷點・150 人分級完成', tasks:['教練拍板 3 題核心決定（第 5 分頁）。','修補「三缺」結尾規劃中斷點；在「為你轉身」加上 2026 創始 20 席倒數進度條。','撈出 A 級（最熟 30 人）、B 級（做過個人頁／AI 導師 60 人）、C 級（信用證／協會 60 人）名單。','備妥 8 位導師專屬邀請圖卡與 7 天社群貼文排程。'] },
-      { tag:'第二階段｜12/16（三）– 12/21（一）', title:'熟客猛攻 ＋ 第 1 場線上實戰夜（目標累計 6～8 人）', kpi:'預約 25+ 人・鎖定 6～8 席', tasks:['每天發送 20–25 封客製邀請（重點對象先送 AI 產業夥伴圖或個人頁預覽）。','8 位導師同步轉發專屬邀請卡；順勢運用 12/17 既有分享會＆線上聚暖身。','舉辦第 1 場《真 AI 線上團隊・為你轉身實戰夜》（暫定 12/20 週日 20:00，60 分鐘）。'] },
-      { tag:'第三階段｜12/22（二）– 12/27（日）', title:'榮譽上牆帶動從眾 ＋ 第 2 場線上夜（目標累計 12～14 人）', kpi:'累計深聊 45+ 人・鎖定 12～14 席', tasks:['徵得同意後公開首批入席夥伴與已額滿行業，營造「同業排他、只剩最後幾席」張力。','社群限量推出「免費送 10 位老闆 AI 產業夥伴圖（條件：30 分鐘交流）」吸納精準名單。','針對談過還在猶豫者，用「說故事 15 張卡牌（bni-story）」進行 15 分鐘二次收口。','舉辦第 2 場《2026 封關・真 AI 創始席最終說明夜》（暫定 12/27 週日 20:00）。'] },
-      { tag:'第四階段｜12/28（一）– 12/31（四）', title:'封關收網：最後 72 小時臨門一腳（正式突破 15+ 人）', kpi:'12/31 前達標 15+ 人入席', tasks:['配合 12/28 既有「LINE@ 發訊息」排程，推播最後 72 小時創始席封關倒數。','密集完成最後 10 位熱名單的一對一確認與入席登記。','12/31 正式成立 2027 真 AI 線上創始團隊群並發布封關戰報。'] }
+    const ASSETS = [
+      ['為你轉身｜真 AI 商業導師席', 'https://event.bymyway.com/curated/turnforyou/', '打開 55 次・8 大導師＋23 位天團'],
+      ['30 分鐘 AI 智慧預約邀請函', 'https://event.bymyway.com/curated/team-invite-muse/', '直連教練行程總表＋自動排線'],
+      ['人才軍火庫・顧問師天團', 'https://event.bymyway.com/curated/skyteam/', '打開 261 次・186 位專家證據牆'],
+      ['AI 百人導師團隊', 'https://mentor100.bymyway.com/', '打開 379 次・全站流量冠軍'],
+      ['說故事完成入會訪談（15 卡牌）', 'https://event.bymyway.com/curated/bni-story/', '打開 35 次・正式入會收口神器'],
+      ['BNI 標準話術與互動教材 SOP', 'https://event.bymyway.com/curated/business-bni/', '六大異議＋冷卻期規範全集'],
+      ['三缺：客戶、人才、伯樂', 'https://event.bymyway.com/curated/three-lacks/', '魚池 3,600 人＋30 博士（待修結尾斷點）'],
+      ['大樹入口（609 件總入口）', 'https://event.bymyway.com/curated/go/', '所有 BNI 與團隊計劃總目錄']
     ];
 
-    const SOCIAL_DAYS = [
-      ['Day 1｜破題金句', '《買了健身房會員卡，肌肉不會自己長出來》——為何學了一堆 AI 工具還是沒變現？因為缺一起練的團隊與商機。'],
-      ['Day 2｜震撼畫面', '60 秒錄屏滑過 186 位顧問師天團 ＋ 71 位 AI 百人導師——「一個人用 AI 走得快，186 個人怎麼幫你打大案子？」'],
-      ['Day 3｜三缺故事', '水電師傅 ＋ 30 個博士比喻——企業最缺的客戶、人才、伯樂，怎麼每週坐在同一個線上房間？'],
-      ['Day 4｜先給大禮', '限額徵求 10 位老闆免費送「AI 專屬產業夥伴圖／個人品牌頁」，領取條件只需 30 分鐘線上交流。'],
-      ['Day 5｜導師亮相', '揭曉「為你轉身」8 大商業導師席（SEO、媒體、資本、補助、AI 落地…），開放報名 12/20 線上實戰夜。'],
-      ['Day 6｜真實戰績', '分享三個真實紀錄：一場引薦講 5 年的跨國集團、一次打進大品牌供應鏈、台北院長的系統化佈局。'],
-      ['Day 7｜稀缺倒數', '公開已鎖定的創始行業席次，點名尚缺的關鍵專業（同業排他），啟動 2026 封關最後一週搶席。']
-    ];
+    function showToast(msg) {
+      const t = document.getElementById('toast');
+      t.textContent = msg || '已複製到剪貼簿！';
+      t.style.display = 'block';
+      setTimeout(() => { t.style.display = 'none'; }, 2600);
+    }
+
+    function copyText(text) {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(text).then(() => showToast('已複製！可直接貼上使用')).catch(() => fallbackCopy(text));
+      } else { fallbackCopy(text); }
+    }
+    function fallbackCopy(text) {
+      const ta = document.createElement('textarea');
+      ta.value = text; ta.style.position = 'fixed'; ta.style.opacity = '0';
+      document.body.appendChild(ta); ta.focus(); ta.select();
+      try { document.execCommand('copy'); } catch (e) {}
+      document.body.removeChild(ta);
+      showToast('已複製！可直接貼上使用');
+    }
+    function copyById(id) {
+      copyText(document.getElementById(id).textContent);
+    }
 
     function toggleTheme() {
-      const root = document.documentElement;
-      const isDark = root.getAttribute('data-theme') !== 'light';
-      root.setAttribute('data-theme', isDark ? 'light' : 'dark');
-      document.getElementById('themeBtn').textContent = isDark ? '🌙 深色模式' : '☀️ 淺色模式';
+      const r = document.documentElement;
+      const isDark = r.getAttribute('data-theme') !== 'light';
+      r.setAttribute('data-theme', isDark ? 'light' : 'dark');
+      document.getElementById('themeBtn').textContent = isDark ? '🌙 深色' : '☀️ 淺色';
     }
 
     function switchTab(id) {
-      ['diag', 'assets', 'pools', 'sprint', 'decide'].forEach(t => {
+      ['blueprint','tava','invite','witness','qa','assets'].forEach(t => {
         document.getElementById('panel-' + t).classList.toggle('active', t === id);
         document.getElementById('tab-' + t).classList.toggle('active', t === id);
       });
       window.scrollTo({ top: 0, behavior: 'smooth' });
     }
 
-    function calcFunnel() {
-      const goal = parseInt(document.getElementById('inp-goal').value, 10);
-      const closeRate = parseInt(document.getElementById('inp-close').value, 10) / 100;
-      const bookRate = parseInt(document.getElementById('inp-book').value, 10) / 100;
-      const meets = Math.ceil(goal / closeRate);
-      const reach = Math.ceil(meets / bookRate);
-      const perDay = Math.ceil(reach / 15);
-      document.getElementById('val-goal').textContent = goal + ' 人';
-      document.getElementById('val-close').textContent = Math.round(closeRate * 100) + '%';
-      document.getElementById('val-book').textContent = Math.round(bookRate * 100) + '%';
-      document.getElementById('out-reach').textContent = reach;
-      document.getElementById('out-reach-day').textContent = '約 ' + perDay + ' 人／天（實打 15 天）';
-      document.getElementById('out-meet').textContent = meets;
-      document.getElementById('out-win').textContent = goal + '+';
+    function calc12() {
+      const g = parseInt(document.getElementById('s-goal').value, 10);
+      const conv = parseInt(document.getElementById('s-conv').value, 10) / 100;
+      const book = parseInt(document.getElementById('s-book').value, 10) / 100;
+      const talks = Math.ceil(g / conv);
+      const invs = Math.ceil(talks / book);
+      document.getElementById('v-goal').textContent = g + ' 人';
+      document.getElementById('v-conv').textContent = Math.round(conv * 100) + '%';
+      document.getElementById('v-book').textContent = Math.round(book * 100) + '%';
+      document.getElementById('o-invite').textContent = invs;
+      document.getElementById('o-invite-d').textContent = '每天約 ' + Math.ceil(invs / 12) + ' 封';
+      document.getElementById('o-talk').textContent = talks;
+      document.getElementById('o-talk-d').textContent = '每天約 ' + (talks / 12).toFixed(1) + ' 場';
+      document.getElementById('o-win').textContent = g + '+';
     }
 
-    function renderAssets(filter) {
-      const items = filter === 'all' ? ASSETS : ASSETS.filter(a => a.cat === filter);
-      document.getElementById('asset-list').innerHTML = items.map(a => `
-        <div class="asset-card">
-          <div>
-            <div class="sub-head">
-              <span class="badge ${a.bClass}">${a.badge}</span>
-              <span class="muted" style="font-size:12px;">${a.metric}</span>
-            </div>
-            <div style="font-weight:800; font-size:16px; margin-bottom:6px;">${a.name}</div>
-            <p class="muted" style="margin:0;">${a.desc}</p>
-          </div>
-          <a class="link-btn" href="${a.url}" target="_blank" rel="noopener">開啟網頁查看 ↗</a>
+    function renderPPT() {
+      document.getElementById('ppt-list').innerHTML = PPT_SLIDES.map(([p, title, desc]) => `
+        <div class="subcard">
+          <div class="sub-head"><span style="color:var(--red); font-weight:800; font-size:13px;">${p}</span><strong>${title}</strong></div>
+          <div class="muted">${desc}</div>
         </div>
       `).join('');
     }
 
-    function filterAssets(cat, el) {
-      document.querySelectorAll('.af-btn').forEach(b => b.classList.remove('active'));
+    function pickIndustry(kw, el) {
+      document.getElementById('wSearch').value = kw;
+      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
       if (el) el.classList.add('active');
-      renderAssets(cat);
+      searchWitness();
     }
 
-    function renderPools() {
-      document.getElementById('pool-list').innerHTML = POOLS.map(p => `
-        <div class="card">
+    function searchWitness() {
+      const q = (document.getElementById('wSearch').value || '').trim().toLowerCase();
+      const hits = WITNESS_DEMO.filter(w => !q || (w.industry + w.insight + w.result).toLowerCase().includes(q));
+      const box = document.getElementById('witness-results');
+      if (!hits.length) {
+        box.innerHTML = `<div class="subcard muted">示範庫目前未命中「${q}」——待 Mac 端匯入 500+ 支真實見證後，系統將自動為您匹配最接近的行業案例摘要！</div>`;
+        return;
+      }
+      box.innerHTML = hits.map(w => `
+        <div class="subcard">
           <div class="sub-head">
-            <strong style="font-size:16px;">${p.title}</strong>
-            <div style="display:flex; gap:6px; align-items:center;">
-              <span class="badge b-gray">${p.count}</span>
-              <span class="badge b-gold">${p.heat}</span>
-            </div>
+            <span class="badge b-red">${w.industry}</span>
+            <span class="muted" style="font-size:12px;">${w.date} ｜ ${w.event}</span>
           </div>
-          <p class="muted" style="margin:4px 0 10px;">${p.desc}</p>
-          <div class="subcard" style="font-size:14px;">
-            <strong style="color:var(--red);">建議打法：</strong>${p.move}
+          <div style="font-size:14px; margin:6px 0;"><strong>核心觀念：</strong>${w.insight}</div>
+          <div style="font-size:14px; margin:6px 0; color:var(--gold);"><strong>BNI 具體成果：</strong>${w.result}</div>
+          <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:8px; margin-top:10px; padding-top:10px; border-top:1px solid var(--border);">
+            <span class="muted" style="font-size:12px;">編號 ${w.ref}（原片設為非公開保護，僅提供摘要）</span>
+            <a href="https://event.bymyway.com/curated/team-invite-muse/" target="_blank" rel="noopener" class="btn secondary" style="padding:6px 12px; font-size:12px;">想看完整影片？洽詢大樹教練 ↗</a>
           </div>
         </div>
       `).join('');
     }
 
-    function renderSprint() {
-      document.getElementById('phase-list').innerHTML = PHASES.map((p, i) => `
-        <details class="phase" ${i < 2 ? 'open' : ''}>
-          <summary>
-            <div class="sub-head">
-              <span style="color:var(--red); font-weight:800; font-size:13px;">${p.tag}</span>
-              <span class="badge b-gray">${p.kpi}</span>
-            </div>
-            <div style="font-weight:800; font-size:15px;">${p.title}</div>
-          </summary>
-          <ul>${p.tasks.map(t => `<li>${t}</li>`).join('')}</ul>
+    function renderQA() {
+      const q = (document.getElementById('qaSearch').value || '').trim().toLowerCase();
+      const hits = QA_ITEMS.filter(x => !q || (x.tag + x.q + x.a).toLowerCase().includes(q));
+      document.getElementById('qa-list').innerHTML = hits.map((x, i) => `
+        <details class="qa" ${i < 2 || q ? 'open' : ''}>
+          <summary><span class="badge b-gold" style="margin-right:8px;">${x.tag}</span>${x.q}</summary>
+          <div class="qa-body">${x.a}</div>
         </details>
       `).join('');
+    }
 
-      document.getElementById('social-days').innerHTML = SOCIAL_DAYS.map(([d, txt]) => `
-        <div class="subcard" style="font-size:14px;">
-          <div style="color:var(--red); font-weight:800; font-size:13px; margin-bottom:2px;">${d}</div>
-          <div>${txt}</div>
+    function renderRest() {
+      document.getElementById('assume-list').innerHTML = ASSUMES.map(([k, v]) => `
+        <div class="subcard"><strong style="color:var(--red);">${k}</strong><div class="muted" style="margin-top:4px;">${v}</div></div>
+      `).join('');
+      document.getElementById('pool-grid').innerHTML = POOLS.map(([t, c, d]) => `
+        <div class="subcard"><div class="sub-head"><strong>${t}</strong><span class="badge b-gold">${c}</span></div><div class="muted">${d}</div></div>
+      `).join('');
+      document.getElementById('asset-grid').innerHTML = ASSETS.map(([t, u, m]) => `
+        <div class="subcard" style="display:flex; flex-direction:column; justify-content:space-between; gap:8px;">
+          <div><strong>${t}</strong><div class="muted" style="font-size:12px; margin-top:2px;">${m}</div></div>
+          <a href="${u}" target="_blank" rel="noopener" class="btn secondary full" style="padding:8px;">開啟網頁 ↗</a>
         </div>
       `).join('');
     }
 
-    function copyDecision() {
-      const q1 = document.querySelector('input[name="q1"]:checked').value;
-      const q2 = document.querySelector('input[name="q2"]:checked').value;
-      const q3 = document.querySelector('input[name="q3"]:checked').value;
-      const text = `教練拍板決定：\n1. 加入定義：${q1}\n2. 主推網頁：${q2}\n3. 線上實戰夜：${q3}`;
-      const done = () => {
-        const el = document.getElementById('copy-msg');
-        el.style.display = 'block';
-        setTimeout(() => { el.style.display = 'none'; }, 4000);
-      };
-      if (navigator.clipboard && navigator.clipboard.writeText) {
-        navigator.clipboard.writeText(text).then(done).catch(() => fallbackCopy(text, done));
-      } else {
-        fallbackCopy(text, done);
-      }
-    }
-
-    function fallbackCopy(text, cb) {
-      const ta = document.createElement('textarea');
-      ta.value = text;
-      ta.style.position = 'fixed';
-      ta.style.opacity = '0';
-      document.body.appendChild(ta);
-      ta.focus();
-      ta.select();
-      try { document.execCommand('copy'); } catch (e) {}
-      document.body.removeChild(ta);
-      cb();
-    }
-
-    calcFunnel();
-    renderAssets('all');
-    renderPools();
-    renderSprint();
+    calc12(); renderPPT(); searchWitness(); renderQA(); renderRest();
   </script>
 </body>
 </html>

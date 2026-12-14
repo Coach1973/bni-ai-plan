@@ -1,0 +1,4 @@
+# 保護未公開 YouTube 原片 ID、原始逐字稿與私人 NotebookLM 原始檔，避免誤推公開倉庫
+data/youtube_raw/
+data/notebooklm/
+.DS_Store
