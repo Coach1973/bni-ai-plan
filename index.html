@@ -639,19 +639,22 @@
 
         <!-- Mac 軍師一鍵接力包 -->
         <div class="card">
-          <div class="eyebrow">雲端架構師 × Mac mini 無縫接力（免給帳號密碼）</div>
-          <h2 class="card-title">如何 1 步把 500 支 YouTube 見證 ＋ NotebookLM 三本筆記灌進系統？</h2>
+          <div class="eyebrow">雲端架構師 × Mac mini 全自動接力（教練完全不必手動建播放清單！）</div>
+          <h2 class="card-title">一鍵派工給 Mac 軍師：自動掃描 500+ 支非公開見證 ＋ 匯出 NotebookLM 三本筆記</h2>
           <p class="muted" style="margin:6px 0 10px;">
-            我已在這個 GitHub 倉庫的 <code>scripts/</code> 寫好兩支自動化工具（並透過 <code>.gitignore</code> 鎖死原片網址不外流）。回到 Mac 電腦後，把底下這段指令丟給 Mac 軍師執行，就會自動跑完：
+            <strong>完全不需要教練手動挑片或建播放清單！</strong>Mac 軍師直接透過本機已登入的 Chrome 掃描這三、四年全部影片（含非公開），用固定標題格式（<code>202X日期 ＋ 分會 ＋ 姓名 ＋ 主題</code>）自動過濾並抓字幕（不下載影片），再蒸餾成不含原片連結的安全摘要庫推上線：
           </p>
-          <pre class="prompt-box" id="macCmd" style="max-height:none;">請幫我執行以下兩件事（腳本都已寫好在 Coach1973/bni-ai-plan 倉庫）：
-1. 先把 https://github.com/Coach1973/bni-ai-plan.git 拉到本機 ~/github_repos/bni-ai-plan。
-2. 執行 bash scripts/export_notebooklm_notes.sh，用已登入的 nlm 把我的三本筆記（「大樹訪談精華」「咖啡會議」「分會成長策略」）匯出摘要。
-3. 等我給你 YouTube 見證分享會播放清單網址後，執行：
-   python3 scripts/build_youtube_witness_index.py "<播放清單網址>" --cookies chrome
-   只抓標題＋字幕不下載影片，接著把逐字稿批次蒸餾成不含原片連結的正式 witness_index.json 推回 bni-ai-plan！</pre>
+          <pre class="prompt-box" id="macCmd" style="max-height:none;">【派工給 Mac 軍師（Claude）】教練完全不用動手，請直接全自動執行：
+1. 把 https://github.com/Coach1973/bni-ai-plan.git 拉到本機 ~/github_repos/bni-ai-plan（若已存在先 git pull）。
+2. 執行 bash scripts/export_notebooklm_notes.sh，用 Mac 已登入的 nlm 把教練 NotebookLM 裡三本核心筆記（「大樹訪談精華」「咖啡會議」「分會成長策略」）匯出重點摘要（不含隱私個資）存到 notes/notebooklm_summary.md 並推回 bni-ai-plan。
+3. YouTube 500+ 支非公開 BNI 見證影片（不要叫教練手動做播放清單！也不用浪費時間在網頁點 500 次建清單）：
+   - 先用本機已登入的 Chrome（Claude-in-Chrome 進 YouTube Studio 內容頁，或 yt-dlp --cookies-from-browser chrome 抓頻道全部上傳清單）把所有影片的 {id, title, date} 一次匯出到 /tmp/yt_studio_videos.json。
+   - 跑測試預覽確認標題命中率（固定格式：前面 202X 日期 ＋ 後面有分會／姓名／主題）：
+     python3 scripts/build_youtube_witness_index.py --from-json /tmp/yt_studio_videos.json --dry-run
+   - 確認命中 500+ 支無誤後，拿掉 --dry-run 正式批次抓取繁中／自動字幕（不下載影片檔），產出本機 data/youtube_raw/raw_witnesses.jsonl（已被 .gitignore 鎖死絕不外流）。
+   - 將逐字稿批次蒸餾成「不含任何 YouTube 原片網址」的 data/witness_index.json（欄位：ref_code、date、event、chapter、member、industry、insight_summary、result_highlight），commit 並 push 回 Coach1973/bni-ai-plan，線上 500 見證 AI 搜尋系統即自動接上真資料！</pre>
           <div style="margin-top:10px;">
-            <button class="btn secondary" onclick="copyById('macCmd')">複製給 Mac 軍師的指令</button>
+            <button class="btn" onclick="copyById('macCmd')">一鍵複製派工單給 Mac 軍師</button>
           </div>
         </div>
       </div>
@@ -819,26 +822,49 @@
       `).join('');
     }
 
+    let WITNESS_LIST = WITNESS_DEMO;
+
+    function loadRealWitnesses() {
+      fetch('./data/witness_index.json')
+        .then(r => r.ok ? r.json() : null)
+        .then(arr => {
+          if (Array.isArray(arr) && arr.length > 0) {
+            WITNESS_LIST = arr.map(x => ({
+              ref: x.ref_code || x.ref || '',
+              date: x.date || '',
+              event: x.event || '全台灣 BNI 見證分享會',
+              industry: x.industry || '跨業見證',
+              chapter: x.chapter || '',
+              member: x.member || '',
+              insight: x.insight_summary || x.insight || '',
+              result: x.result_highlight || x.result || ''
+            }));
+            searchWitness();
+          }
+        })
+        .catch(() => {});
+    }
+
     function pickIndustry(kw, el) {
       document.getElementById('wSearch').value = kw;
-      document.querySelectorAll('.chip').forEach(c => c.classList.remove('active'));
+      document.querySelectorAll('#panel-witness .chip').forEach(c => c.classList.remove('active'));
       if (el) el.classList.add('active');
       searchWitness();
     }
 
     function searchWitness() {
       const q = (document.getElementById('wSearch').value || '').trim().toLowerCase();
-      const hits = WITNESS_DEMO.filter(w => !q || (w.industry + w.insight + w.result).toLowerCase().includes(q));
+      const hits = WITNESS_LIST.filter(w => !q || (w.industry + w.chapter + w.member + w.insight + w.result).toLowerCase().includes(q)).slice(0, 30);
       const box = document.getElementById('witness-results');
       if (!hits.length) {
-        box.innerHTML = `<div class="subcard muted">示範庫目前未命中「${q}」——待 Mac 端匯入 500+ 支真實見證後，系統將自動為您匹配最接近的行業案例摘要！</div>`;
+        box.innerHTML = `<div class="subcard muted">目前資料庫未命中「${q}」——可換個相近行業關鍵字試試，或待 Mac 軍師匯入全部 500+ 則見證後再搜！</div>`;
         return;
       }
       box.innerHTML = hits.map(w => `
         <div class="subcard">
           <div class="sub-head">
             <span class="badge b-red">${w.industry}</span>
-            <span class="muted" style="font-size:12px;">${w.date} ｜ ${w.event}</span>
+            <span class="muted" style="font-size:12px;">${w.date} ｜ ${w.event}${w.chapter ? '・' + w.chapter : ''}${w.member ? '・' + w.member : ''}</span>
           </div>
           <div style="font-size:14px; margin:6px 0;"><strong>核心觀念：</strong>${w.insight}</div>
           <div style="font-size:14px; margin:6px 0; color:var(--gold);"><strong>BNI 具體成果：</strong>${w.result}</div>
@@ -933,7 +959,7 @@
       `;
     }
 
-    calc12(); selectTier(0); renderPPT(); searchWitness(); renderQA(); renderRest();
+    calc12(); selectTier(0); renderPPT(); searchWitness(); loadRealWitnesses(); renderQA(); renderRest();
   </script>
 </body>
 </html>
