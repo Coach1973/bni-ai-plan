@@ -259,7 +259,7 @@
     <!-- Hero -->
     <header class="hero">
       <div class="hero-top">
-        <span class="pill-red">V2.0 完整架構版・12 天奇蹟人才流水線</span>
+        <span class="pill-red">V2.1 完整架構版・12 天奇蹟人才流水線（含四層級分層訪談）</span>
         <div class="top-right">
           <span class="countdown">衝刺目標：<strong>12 天 15+ 人</strong></span>
           <button class="theme-btn" id="themeBtn" onclick="toggleTheme()">☀️ 淺色</button>
@@ -375,6 +375,36 @@
           </div>
         </div>
 
+        <!-- 汪洋大海 × 肥沃大地：四層級自選訪談分層器 -->
+        <div class="card">
+          <div class="eyebrow">第五步新構想・從一人專家到上市櫃都適得其所</div>
+          <h2 class="card-title">汪洋大海 × 肥沃大地｜四層級「自選航道」訪談策略</h2>
+          <div class="grid-2" style="margin:10px 0 12px;">
+            <div class="subcard">
+              <strong style="color:var(--gold);">🌊 比喻一：汪洋大海生態圈</strong>
+              <div class="muted" style="margin-top:4px;">從小蝦米到大鯨魚都有，大家在這座大海裡各自自在、樂在其中、適得其所、共生共存。</div>
+            </div>
+            <div class="subcard">
+              <strong style="color:var(--green);">🌱 比喻二：肥沃的大地</strong>
+              <div class="muted" style="margin-top:4px;">無論你是什麼樣的種子，只要你有生命力，就能在這片大地裡被滋養、長出屬於自己的果實。</div>
+            </div>
+          </div>
+
+          <div class="subcard" style="margin-bottom:12px; font-size:13px;">
+            <strong style="color:var(--red);">📊 台灣企業規模官方查證（經濟部／行政院最新數據）：</strong>
+            <span class="muted">依《中小企業認定標準》第 2、3 條，法定<strong>中小企業</strong>為「資本額 1 億元以下，或經常僱用員工<strong>未滿 200 人</strong>」；其中員工<strong>未滿 5 人</strong>為法定<strong>小規模／微型企業</strong>。全台灣中小微企業達 <strong>171.6 萬家</strong>，其中微型店家高達 <strong>102.9 萬家（逾六成）</strong>——完全印證教練「台灣以一人專家、夫妻店、家庭小作坊居多」的精準觀察！</span>
+          </div>
+
+          <div class="muted" style="font-size:13px; margin-bottom:8px;"><strong>👇 點選受訪者自選的創業層級，立即切換專屬訪談策略：</strong></div>
+          <div class="chip-row" style="margin-top:0; margin-bottom:12px;">
+            <button class="chip active" id="tier-btn-0" onclick="selectTier(0)">🌱 1. 創業挑戰者（0–5 年）</button>
+            <button class="chip" id="tier-btn-1" onclick="selectTier(1)">⚔️ 2. 業界達人（10–20 年）</button>
+            <button class="chip" id="tier-btn-2" onclick="selectTier(2)">🏢 3. 規模企業（展店／20–199 人）</button>
+            <button class="chip" id="tier-btn-3" onclick="selectTier(3)">👑 4. 大師／宗師級（20–30+ 年）</button>
+          </div>
+          <div id="tier-detail"></div>
+        </div>
+
         <!-- 12 天訪談次數倒推試算器 -->
         <div class="card">
           <div class="eyebrow">算出次數，紀律打滿就能創造奇蹟</div>
@@ -473,8 +503,19 @@
 
 ▍區塊 5｜開門見山：為什麼我們套用 78 國 BNI 世界級遊戲規則？
 - 標題：不重新發明輪子，直接站上 78 國驗證過的球場
-- 內文：我們開門見山告訴你，這支全線上 AI 團隊套用的是全球 78 個國家正在運行的 BNI 世界級商務打法。就像打一場職業棒球賽或足球賽，每個人都先懂規則、各守其位，才能打出精采的組合拳。我們要調動的，正是這套系統背後那群「願意早起、願意讓事業成長、有條件也有資源」的企業家。
+- 雙生態比喻卡片：
+  1. 【汪洋大海生態圈】這裡從小蝦米到大鯨魚都有，從一人工作室到上市櫃企業，各自自在、樂在其中、適得其所。
+  2. 【肥沃的大地】無論你是什麼樣的種子，只要有生命力，就能在這片大地被滋養、長出果實。
+- 內文：台灣有超過 171.6 萬家中小微企業，其中逾百萬家是一人專家、夫妻店與微型團隊。我們開門見山告訴你，這支全線上 AI 團隊套用的是全球 78 國運行的 BNI 世界級商務打法（如棒球賽、足球賽與駕照規則），直接調動背後願意早起、追求事業成長的企業家資源。
 - 地域貼心說明：本計畫為「全線上 AI 分會」，不受地域限制；若您位於台南或台中且偏好實體見面，我們也樂意為您轉介至最合適的在地實體分會！
+
+▍區塊 5.5｜互動分層：你在創業這條路上的哪一層級？（讓訪客自選，再帶入專訪）
+- 標題：選一張最像你現在狀態的卡牌，看我們怎麼幫你加速
+- 4 張可點擊切換說明的互動卡：
+  1. 【創業挑戰者｜0–5 年新手／一人專家】→ 給你機會＋當你的「時間壓縮器」，把單打獨鬥 3～5 年的路縮短到 1 年達標。
+  2. 【業界達人｜10–20 年江湖老將】→ 打一盤好菜組合拳，幫你提高接單率、拉高客單價、讓優質客戶更穩定。
+  3. 【規模企業｜2–3 家店／20–199 人團隊】→ 企業健身房系統化擴張，派核心幹部佈局、打進供應鏈、接軌政府研發補助與資本信託。
+  4. 【大師／宗師級｜20–30 年以上泰斗】→ 尊榮禮聘進顧問師天團／顧問天使團，給你名譽聲望與舞台尊重，聯手攻政府標案與大公司大案！
 
 ▍區塊 6｜500+ 則跨行業見證 AI 查詢預告區
 - 標題：擔心你的行業在這裡沒有案例？500 則以上真實見證替你證明
@@ -659,7 +700,7 @@
       ['P3｜痛點共鳴（4 分鐘）', '被埋沒的實力派', '點破「有才華卻沒被看見」的窘境；定義才華＝專長 × 態度 × 人格特質 × 社會公益；貴人相助的前提是「先看見你」。'],
       ['P4｜核心比喻（5 分鐘）', '從單一食材變成「一盤好菜」', '高麗菜＋辣椒＋蒜苗、一顆雞蛋四種變化、青椒肉絲炒飯賣高價——市場買單的是「組合拳綜合體」，不是單打獨鬥！'],
       ['P5｜三階資源（5 分鐘）', '客戶 × 夥伴 × 顧問天使團', '第一階解收入（6 年 3,600 來賓魚池）→ 第二階解夥伴（186 位天團＋雙軌制）→ 第三階解伯樂（有計畫書就啟動顧問天使團集團支援）。'],
-      ['P6｜開門見山（5 分鐘）', '為什麼套用 78 國 BNI 世界級打法？', '用「職業棒球賽／足球賽＋駕照規則」說明：不重新發明輪子，直接借力這群願意早起、追求事業成長的企業主；我們組的是「全線上 AI 團隊」（台南／台中偏好實體可轉介）。'],
+      ['P6｜開門見山（5 分鐘）', '汪洋大海 × 肥沃大地：78 國 BNI 世界級打法', '用「汪洋大海（小蝦米到大鯨魚共存）」「肥沃大地（任何種子都能被滋養）」＋「職業棒球賽／駕照規則」說明：不管你是初創挑戰者、10 年達人、規模企業或 30 年宗師，都能在全線上 AI 團隊找到對應位置（台南／台中偏好實體可轉介）。'],
       ['P7｜消除疑慮（3 分鐘）', '500+ 則跨行業成功見證實證', '現場示範查詢 2–3 位出席者所屬行業的見證摘要，直接終結「我這個行業來這裡有沒有效？」的疑問。'],
       ['P8｜當場收口（3 分鐘）', '邀請進入「30 分鐘深度專訪」', '強調不是面試，是為您精準對接資源的深度專訪！現場丟出預約連結，趁熱約滿未來 48 小時空檔（就算暫不入隊，優秀人才也能進外部資源顧問庫）。']
     ];
@@ -835,7 +876,64 @@
       `).join('');
     }
 
-    calc12(); renderPPT(); searchWitness(); renderQA(); renderRest();
+    const TIER_DATA = [
+      {
+        title: '🌱 層級 1｜創業挑戰者（初出茅廬的新手：創業 0–5 年／一人專家／微型店）',
+        badge: '核心策略：給機會 ＋ 時間壓縮器',
+        need: '剛起步有衝勁與本事，但沒曝光、缺人脈、單打獨鬥試錯成本太高。',
+        strategy: '直接給他上舞台的機會，邀請加入線上團隊借力 186 位天團與每週 3,600 來賓活水，把原本單打獨鬥 3～5 年才走完的路，濃縮到 1 年內達標！',
+        opener: '「你現在最缺的不是努力，是不要再花 3～5 年繞遠路。進來這片肥沃的大地，讓我們的團隊與 AI 工具把你的 3 年壓縮成 1 年！」',
+        weapon: '免費個人品牌頁／AI 產業夥伴圖 ＋ 真 AI 創始席位 ＋ 500 則同業新人逆襲見證'
+      },
+      {
+        title: '⚔️ 層級 2｜業界達人／實戰專家（深耕 10–20 年・江湖老將）',
+        badge: '核心策略：事業升級 ＋ 一盤好菜組合拳',
+        need: '口碑與專業已經過關，但仍卡在「接單靠個人、客單價上不去、客源不穩定」的天花板。',
+        strategy: '幫他的事業更上一層樓——規模更好、品質更好！用「一盤好菜組合拳」（高麗菜＋辣椒蒜苗／青椒肉絲炒飯）幫他把單一專業打包成高溢價整合方案，全面拉高接單率、客單價與客戶穩定度。',
+        opener: '「你已經是頂級食材，單賣太可惜了！我們幫你配齊旁邊的蒜苗、辣椒與大廚，把你的接單率、客單價跟穩定度直接拉升一個檔次。」',
+        weapon: '一盤好菜組合拳 ＋ 8 位商業導師席（SEO／媒體／數位轉型）＋ 30 分鐘資源對接專訪'
+      },
+      {
+        title: '🏢 層級 3｜規模企業主（已有 2–3 家店，或 20～199 人規模中小企業）',
+        badge: '核心策略：企業健身房 ＋ 系統化佈局',
+        need: '企業已具規模，但業務開發靠老闆扛太累、想打進大品牌供應鏈、想接軌政府補助或資本槓桿。',
+        strategy: '定位為「企業健身房」與「系統化佈局」——分享台北院長派十幾位醫生進不同分會、辦公家具二代幫包材打進大自行車廠供應鏈的真實紀錄，並對接真 AI 團隊的「政府研發補助、銀行信託、股權財務」顧問資源。',
+        opener: '「你的規模已經不是找零星客戶，而是打造一套不靠你一個人扛的系統化引薦與供應鏈通道，甚至派核心幹部代表佈局！」',
+        weapon: '真實紀錄（台北院長／自行車供應鏈）＋ 真 AI 四大象限（研發補助／信託 IPO）＋ 企業健身房模型'
+      },
+      {
+        title: '👑 層級 4｜大師級／宗師級（20～30 年以上資歷・行業泰斗與權威）',
+        badge: '核心策略：尊榮顧問師席 ＋ 政府／大公司集團大案',
+        need: '功成名就，不在乎小額零星單，真正在乎的是「名譽聲望、被高度尊重、找到傳承舞台」，以及能調動集團力量去攻政府標案或上市櫃大案。',
+        strategy: '最高規格禮遇！奉為「186 位顧問師天團／為你轉身商業導師席／顧問天使團」核心顧問師，給予高度尊重與榮耀舞台，並以團隊集團式力量共同承接政府大型標案與上市櫃企業專案！',
+        opener: '「像您這樣二三十年功力的宗師，我們不是請您來跑業務——我們想禮聘您進顧問師天團與顧問天使團，一起聯手接政府與大公司的大案子，把您的智慧傳承下去！」',
+        weapon: '186 位顧問師天團 ＋ 為你轉身商業導師席 ＋ 顧問天使團（集團式專案與投資聯盟）'
+      }
+    ];
+
+    function selectTier(idx) {
+      const t = TIER_DATA[idx] || TIER_DATA[0];
+      for (let i = 0; i < 4; i++) {
+        const b = document.getElementById('tier-btn-' + i);
+        if (b) b.classList.toggle('active', i === idx);
+      }
+      document.getElementById('tier-detail').innerHTML = `
+        <div class="subcard" style="border-left:4px solid var(--red);">
+          <div class="sub-head">
+            <strong style="font-size:15px;">${t.title}</strong>
+            <span class="badge b-red">${t.badge}</span>
+          </div>
+          <div style="font-size:14px; margin:8px 0;"><strong>真實處境：</strong><span class="muted">${t.need}</span></div>
+          <div style="font-size:14px; margin:8px 0;"><strong>專訪打法：</strong>${t.strategy}</div>
+          <div style="font-size:14px; margin:8px 0; padding:10px 12px; background:var(--gold-soft); border-radius:10px; color:var(--gold); font-weight:700;">
+            推薦破冰金句：${t.opener}
+          </div>
+          <div style="font-size:13px; margin-top:8px;" class="muted"><strong>優先亮出的武器：</strong>${t.weapon}</div>
+        </div>
+      `;
+    }
+
+    calc12(); selectTier(0); renderPPT(); searchWitness(); renderQA(); renderRest();
   </script>
 </body>
 </html>
